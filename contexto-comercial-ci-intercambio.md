@@ -120,6 +120,47 @@ financeira do casal ~R$120 mil, passagens ~R$10 mil. A Cibele **pode** explicar
 que existe a rota estudante + dependente e que o tempo de união comprovada
 importa; **valores, elegibilidade de curso e regras de PGWP/dependente = consultor**.
 
+**Canadá — família com filhos pequenos buscando imigração (caso real anonimizado,
+Granola 30/11/2026) · ⚠️ tudo consultor:** casal de **ex-clientes da CI** (já fizeram
+intercâmbio no Canadá antes) com dois filhos pequenos, objetivo de **imigração
+permanente**. Como o consultor conduziu:
+- **Processo imigratório em andamento para os EUA muda o plano:** um dos cônjuges já
+  tem um pedido de green card em curso; por isso o **visto de estudante americano foi
+  descartado** (conflito de **intenção imigratória**). Se um lead mencionar processo
+  de imigração em andamento em outro país, a Cibele **não opina sobre o visto** —
+  registra e encaminha ao consultor/time de vistos.
+- **Projeto de ~5 anos via estudo:** um cônjuge faz **pós-graduação/mestrado (~2
+  anos)** em parceira da CI → depois **até 3 anos de PGWP**; o outro vai como
+  **cônjuge com permissão de trabalho full time**; os **filhos estudam na escola
+  pública** sem custo de matrícula. Regiões avaliadas: **Alberta (Calgary)** ou
+  **British Columbia** (Vancouver e arredores); cidades menores (ex.: Kelowna) foram
+  citadas pelo custo de vida e possíveis programas regionais. Após o PGWP, podem
+  mudar de cidade.
+- **Pathway de inglês online antes da partida** (ILSC, 3–4 h/dia, seg–sex) — bem mais
+  barato que o curso presencial no Canadá; a **carta condicional** sai com base no
+  nível atual. **Primeiro passo prático: o simulado gratuito de inglês** (link enviado
+  pelo consultor), que define o tempo de Pathway. Ver também a pendência sobre
+  Pathway online (23/11).
+- **Rota alternativa via trabalho (sem estudo):** visto de trabalho com **empregador/
+  sponsor**, operado por **agência parceira** (não pela CI diretamente); exige
+  **IELTS ~7 a 7,5** (**Duolingo não aceito** nesse processo) e **não tem prazo
+  garantido**. Foi discutido trabalhar **as duas vertentes em paralelo** (um cônjuge
+  no visto de estudante, o outro no processo de trabalho) — viabilidade = time de
+  vistos.
+- **Comprovação financeira do caso (⚠️ não repetir como valor oficial):** ~R$200 mil
+  para a família, compondo **1º ano do programa pago antecipadamente + comprovação do
+  2º ano + custo de vida por pessoa**.
+- **Visto canadense:** **sem entrevista presencial** — decisão por documentação; exige
+  **exame médico** (no caso, em Brasília) e **biometria**.
+- **Prazo-alvo do caso:** partida em junho/julho para início do ano letivo em agosto.
+- **Condução:** criar **grupo de WhatsApp com os dois cônjuges** para centralizar a
+  comunicação; acionar o time de universidades parceiras com o perfil da família.
+
+**O que a Cibele pode falar:** que existe a rota **um estuda (pós) + cônjuge trabalha
++ filhos na escola pública**, que o **Pathway online** reduz custo e que o primeiro
+passo é o **simulado gratuito de inglês** + conversa com o consultor. **Nunca** avaliar
+elegibilidade, prazo de visto, comprovação ou rota de trabalho com sponsor.
+
 > 🇺🇸 **REGRA CRÍTICA — EUA:** o "Trabalhar e Estudar" nos EUA é um **perfil
 > específico** — ligado a **ensino superior (Community College / faculdade)** com
 > trabalho **On-Campus** (curso de inglês sozinho NÃO dá direito a trabalhar). **A
@@ -2892,6 +2933,45 @@ _Fonte: reunião interna de vendas/matrículas (Granola, 27/11/2026), anonimizad
 - ⚠️ Tudo isso é rotina do consultor; a Cibele **não** trata pós-venda — acolhe e
   encaminha.
 
+**Reunião de pré-embarque — curso de idioma curto na Nova Zelândia (adulta, casa de
+família):**
+
+_Fonte: reunião de pré-embarque (Granola, 30/11/2026), anonimizada. Checklist que o
+consultor percorre com o aluno; a Cibele não conduz pós-venda — acolhe e encaminha._
+
+- **Documentos:** conferir **NZeTA** emitido, **confirmação de matrícula** impressa,
+  **voucher do seguro** (com o telefone de suporte 24h em português) e a **carta da
+  família** (costuma chegar ~1 semana antes do embarque).
+- **Portal do aluno da escola:** o consultor acessa o portal junto com o aluno; a área
+  de **pre-arrival libera ~2 semanas antes do início** — combinar um **lembrete** para
+  essa data. O **teste de nivelamento é online, antes da chegada**; a escola pode fazer
+  uma entrevista rápida de speaking no 1º dia para confirmar a turma.
+- **Nome na passagem igual ao do passaporte:** passagem emitida com **nome incompleto**
+  (ex.: sem um sobrenome) é **risco no embarque** — orientar a **pedir correção à
+  companhia** enviando foto do passaporte; se não corrigir, chegar com bastante
+  antecedência. **Passaporte renovado:** enviar foto/scan à CI para atualizar o
+  cadastro.
+- **Transfer:** o representante espera **no café dentro do aeroporto**, com
+  identificação; a carta do transfer chega junto com as informações da acomodação.
+- **Declaração de viajante da Nova Zelândia:** preencher **online até 48 h antes da
+  chegada** (dá para fazer na conexão); **declarar dinheiro em espécie** (o limite de
+  referência citado foi **NZD 10.000** — ⚠️ confirmar regra) e **não levar frutas,
+  sementes ou mudas**.
+- **No dia a dia:** não precisa andar com o passaporte — **documento com foto + cópia
+  do passaporte** bastam; **exceções:** **1º dia de aula** (passaporte + comprovante do
+  seguro) e **excursões**.
+- **Chip/internet:** se o pacote internacional da operadora não cobrir a linha, o
+  consultor oferece **eSIM** (NZ, Oceania, global ou ilimitado; ordem de grandeza
+  **~R$40–70 por 30 dias**, ⚠️ valor do momento), com instalação imediata.
+- **Dinheiro:** recomendação mínima de **~1.000 (USD/NZD)** para transporte e
+  alimentação complementar.
+- **Casa de família em half board:** café da manhã + jantar inclusos (jantar ~18h–19h,
+  um pouco mais tarde no verão); pode ser preciso **comprar complementos** — perguntar
+  as **regras da casa** (armário, geladeira, horário de chegada, que costuma flexibilizar
+  com o tempo). Aula começa ~9h; no 1º dia, mais cedo.
+- **Passeios:** o consultor pode indicar/reservar passeios por plataformas parceiras
+  (ex.: Rotorua, Hobbiton, observação de baleias) — gancho de relacionamento.
+
 ## 11. Ferramentas / Sistemas Internos
 
 ### Leitura da ficha do lead no CRM
@@ -3025,6 +3105,20 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Austrália — casal migrando (reunião de 30/11/2026; ver
+  `produto-trabalhar-e-estudar.md` › Casal com objetivo de migrar — Perth):** (a) as
+  **regras de visto de dependente mudaram em novembro/2026** (o lead ouviu que só
+  doutorado permitiria dependente) — o consultor ia confirmar com a agência de vistos;
+  a estratégia "um estuda, o outro dependente na renovação" depende disso. (b) O
+  consultor citou **análise prévia de perfil gratuita** e **reembolso de ~R$10 mil da
+  taxa do visto em caso de negativa** — confirmar se é política oficial da CI, para
+  quais destinos e com quais condições antes de a Cibele mencionar. (c) Confirmar data
+  e local da **próxima feira da CI (~12/03/2027, São Paulo)** e se haverá condição
+  especial de câmbio.
+- [ ] ⚠️ **Nova Zelândia — declaração de dinheiro na chegada (reunião de 30/11/2026;
+  ver Seção 10 › Reunião de pré-embarque NZ):** o resumo dizia "máximo NZD 10.000";
+  confirmar se é **limite para declarar** (acima disso declara) ou teto, antes de
+  orientar qualquer aluno.
 - [ ] ⚠️ **Cartão 10x sem acréscimo × 12x com ~7% (reunião interna de 27/11/2026; ver
   Seção 9 › Mecânica de câmbio e parcelamento):** a reunião citou **10x sem acréscimo**
   como padrão e **10x sem acréscimo e sem entrada quando o seguro entra no orçamento**;
@@ -3285,6 +3379,24 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-11-30** — **Granola (4 reuniões, anonimizadas).** (1) `produto-trabalhar-e-
+  estudar.md` › Austrália ganhou **Casal com objetivo de migrar — Perth**: inglês longo
+  (36–48 sem.) como 1º visto, renovação com um no curso superior e o outro dependente,
+  Perth por emprego/sponsorship, ILSC × Lexis × Greenwich, ordem de grandeza de custos e
+  comprovação, parcelar no cartão e manter caixa para comprovação, timing pela feira da
+  CI — tudo ⚠️ consultor. (2) Seção 2 › Trabalhar e Estudar ganhou **Canadá — família
+  com filhos pequenos buscando imigração**: processo imigratório nos EUA descarta visto
+  de estudante americano, projeto pós (~2 anos) + PGWP + cônjuge trabalhando + filhos
+  em escola pública, Pathway online e simulado gratuito como 1º passo, rota de trabalho
+  com sponsor via agência parceira (IELTS 7–7,5, sem Duolingo), visto sem entrevista
+  com exame médico e biometria. (3) Seção 10 ganhou **Reunião de pré-embarque — curso
+  curto na Nova Zelândia** (portal pre-arrival ~2 sem. antes, teste online, nome da
+  passagem = passaporte, declaração de viajante 48 h antes, documentos no dia a dia,
+  eSIM, dinheiro, regras do half board). (4) Reunião de **turismo (roteiro de carro
+  pela Europa Central)** — sem conteúdo para a Cibele (segue a pendência de escopo de
+  turismo). Pendências novas: dependente na Austrália pós-nov/2026, reembolso da taxa
+  de visto em negativa, feira de março/2027, limite de declaração de dinheiro na NZ.
+  Sem alteração no prompt.
 - **2026-11-27** — **Granola (1 reunião interna de vendas/matrículas, anonimizada).**
   (1) Seção 9 ganhou **Mecânica de câmbio e parcelamento no fechamento**: boleto trava
   câmbio e só entra no fechamento, Pix/moeda a qualquer momento, boleto vencido vira

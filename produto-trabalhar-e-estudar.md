@@ -414,6 +414,58 @@ concluído), anonimizada. Complementa a ficha ILSC/Greystone em
   **residências externas** — nomes em Pendências até confirmação. Ordem de
   cidade do lead: Melbourne, depois Sydney ou Adelaide como alternativas.
 
+### Casal com objetivo de migrar (estudo + trabalho → permanência) — Perth (Granola 30/11/2026)
+
+_Fonte: reunião de atendimento anonimizada — casal na faixa dos 30 anos, já
+pós-graduados, inglês em desenvolvimento (estudando há poucos meses), com objetivo
+de **migração permanente** para a Austrália e fechamento planejado para ~3 meses
+depois da reunião._
+
+**Como o consultor conduziu (a Cibele pode usar a lógica, sem cravar nada):**
+- **Primeiro passo é um curso de inglês longo** — **48 semanas, mínimo 36** —
+  justificado pela narrativa "capacidade técnica comprovada, mas inglês ainda em
+  desenvolvimento". **Turno noturno** foi preferido para liberar o dia para
+  trabalhar (lembrar: turno da tarde costuma ser mais barato — ver "Perfil
+  adulto/profissional" acima; a escolha é do consultor).
+- **Plano de renovação já desenhado na primeira conversa:** no visto seguinte,
+  **um dos dois migra para curso superior** (graduação, pós ou VET em nova área) e
+  **o outro fica como dependente**, o que facilita a renovação. ⚠️ As **regras de
+  dependente mudaram recentemente** (o casal ouviu que dependente só seria aceito em
+  doutorado) — o consultor ficou de confirmar com a agência de vistos; ver
+  Pendências em `contexto-comercial-ci-intercambio.md`. A Cibele **não** afirma
+  nada sobre dependente na Austrália.
+- **Cidade:** **Perth** foi escolhida por **maior chance de emprego na área e de
+  eventual sponsorship**.
+- **Escolas em Perth comparadas pelo consultor:** **ILSC** (melhor custo-benefício,
+  maior volume de alunos da CI) · **Lexis** (melhor mix de nacionalidades, suporte
+  muito bom) · **Greenwich** (recomendada **só para turno da manhã**). As redes têm
+  unidades em várias cidades, então dá para **mudar de cidade ou de turno depois,
+  pagando a diferença** (⚠️ condições com o consultor).
+- **Ordem de grandeza do caso (⚠️ não repetir como valor oficial), por pessoa, 36
+  semanas:** curso + OSHC ~R$37 mil · passagem só de ida ~R$8,5 mil · gastos
+  iniciais + 1º mês de acomodação ~R$7–12 mil · taxa de visto ~R$12 mil → **~R$65
+  mil por pessoa (~R$130 mil o casal)**. **Comprovação financeira** citada: **~R$240
+  mil para os dois**.
+- **Estratégia de caixa:** **parcelar curso e passagem no cartão** e **manter o
+  dinheiro guardado para a comprovação financeira**, quitando depois — o consultor
+  monta essa combinação (ver Seção 9 › Mecânica de câmbio e parcelamento em
+  `contexto-comercial-ci-intercambio.md`).
+- **Timing de fechamento:** o casal vai fechar depois de receber um bônus anual;
+  o consultor usou a **feira da CI (prevista para março de 2027, em São Paulo)**
+  como gancho de possível **condição especial de câmbio** — ⚠️ data e condição a
+  confirmar (Pendências). Orçamento de campanha (Black Friday) **expira** e um novo
+  orçamento é refeito com a tabela do mês seguinte.
+- ⚠️ **Análise prévia de perfil e proteção em caso de negativa:** o consultor citou
+  **análise prévia de perfil gratuita** pelo time de vistos e um **reembolso de
+  ~R$10 mil da taxa do visto em caso de negativa**. Isso **ainda não está
+  confirmado na base** — a Cibele **não promete reembolso**; no máximo diz que
+  existe uma **conversa com o time de vistos antes de fechar** (ver Pendências).
+
+**O que a Cibele pode falar:** que, para quem quer ficar mais tempo, o consultor
+desenha um **plano em etapas** (inglês → curso superior/VET) e que a escolha de
+cidade e escola leva em conta trabalho e perfil. **Valores, comprovação, regras de
+dependente e renovação = ⚠️ consultor/time de vistos.**
+
 ### Estudo e Trabalho — comparativo de programas e cursos profissionalizantes
 (caso real anonimizado, Granola 23/09/2026)
 
