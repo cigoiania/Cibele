@@ -81,9 +81,13 @@
 | 2026-11-30 | 06e58c63-9fda-4175-b78e-999753794b68 | Pré-embarque de curso curto na Nova Zelândia (adulta, homestay half board): checklist de documentos, portal da escola com pre-arrival ~2 sem. antes e teste online, nome da passagem igual ao passaporte, transfer, declaração de viajante 48 h antes, documentos no dia a dia, eSIM, dinheiro mínimo, regras da casa — consultor. Localizador, nº de passaporte e dados pessoais descartados. Pendência: limite de declaração de dinheiro. | `contexto-comercial-ci-intercambio.md` (Seção 10) + Pendências |
 | 2026-11-30 | 260bfa56-dadc-4424-9052-493585e31ee4 | Turismo (roteiro de carro pela Europa Central para casal): pacote passagem + hotel + carro + passeios, parcelamento, conta em moeda, PID. Sem conteúdo para a Cibele (segue a pendência de escopo de turismo). | — (só registro) |
 | 2026-11-30 | a82bbf3b-9160-42ea-9a9d-a667df133694 | Casal migrando para a Austrália (Perth): inglês longo 36–48 sem. como 1º visto, renovação com um no curso superior e o outro dependente, ILSC × Lexis × Greenwich em Perth, ordem de grandeza de custos e comprovação, parcelar no cartão e manter caixa para comprovação, fechamento na feira da CI — consultor. Pendências: regra de dependente pós-nov/2026, reembolso da taxa de visto em negativa, feira de março/2027. | `produto-trabalhar-e-estudar.md` (Austrália) + Pendências |
+| 2026-11-30 | not_nixtrdze3mg20k | High School EUA com visto F (família de aluna do 1º ano, embarque ago/2027, quer escolher escola): J subsidiado sem escolha × F em 3 variações (sem escolha, semi-escolha com catálogo de ~4–5 escolas, com escolha), critério por perfil (privada + casa de família, católica, pública, boarding), IB a partir de 2 anos, teto ~R$145–150 mil como filtro (Flórida fora), busca por esporte/interesse, documentação em janeiro e matrícula fev/mar — consultor. Pendências: nome da semi-escolha no descritivo oficial, grafia das escolas, regra do IB. | `contexto-comercial-ci-intercambio.md` (Seção 2, High School nos EUA) + Pendências |
 
 ## Pendentes (visíveis, ainda não processadas)
 
 - `evt_y9tiz0oe2v7yh4` — evento "CI - São Paulo" (26–29/11/2026): **encerrado sem nota
   no Granola** (checado em 30/11/2026) — não há resumo a processar; se o time quiser o
   conteúdo, precisa trazer por outro meio.
+- `not_q5381ozfooemx1` — atendimento de 01/12/2026: **nota vazia, sem resumo** (checado
+  em 01/12/2026, ~1 h após o fim). Rechecar na próxima rodada; se continuar vazia, mover
+  para processadas como "sem conteúdo".

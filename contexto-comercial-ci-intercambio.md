@@ -1488,6 +1488,45 @@ confirmar com o consultor._
     aluno já tenha (Cambridge, etc.). No relato, o certificado permitiria
     **dispensar a taxa do teste de inglês** (~R$ 200) — ⚠️ diverge da base, que
     diz que o ELTIS é **gratuito na loja CI** (ver Pendências).
+- **Reunião de atendimento de 30/11/2026 (Granola, anonimizada — família de
+  aluna do 1º ano do EM, embarque em agosto/2027, notas na média, inglês desde
+  criança, sem restrição de saúde, interesse em agrárias/veterinária, pratica
+  esporte; família quer escolher escola):** modelo de como **apresentar o visto F
+  quando a família quer escolher**.
+  - **Como explicar J × F (a Cibele pode usar a lógica, sem cravar valores):** o
+    **J** é subsidiado — mais barato (referência "a partir de ~R$ 55–60 mil"),
+    mas **sem escolha** de escola, família ou cidade (destino definido em cima da
+    hora, pode ser área rural). O **F** não tem subsídio e dá **mais controle**,
+    em **três variações**: **sem escolha**, **semi-escolha** (a família escolhe
+    dentro de um **catálogo curto de ~4–5 escolas**) e **com escolha**. Moradia em
+    **casa de família** ou **boarding school**; escola **pública ou privada**.
+  - **Critério de recomendação por perfil (⚠️ consultor decide):**
+    **escola privada + casa de família** quando a família quer escolher e quer
+    vivência "americana"; **escola católica** costuma encaixar bem em família
+    religiosa e tem boa relação custo-benefício; **escola pública** = experiência
+    mais independente, turmas maiores e menos suporte individual; **boarding
+    school** = vivência mais **internacional** (muitos estrangeiros) e menos
+    americana. Programa de **2 anos** pode abrir a possibilidade de **International
+    Baccalaureate (IB)** — ⚠️ confirmar caso a caso com o consultor.
+  - **Orçamento como filtro (referências da reunião, ⚠️ consultor confirma):** com
+    teto da família em ~**R$ 145–150 mil/ano**, ficaram **fora** as escolas de
+    elite na Flórida (~R$ 370–420 mil), as intermediárias (~R$ 200 mil+) e até a
+    opção mais barata da Flórida (~R$ 186 mil). Dentro da faixa apareceram escolas
+    **católicas privadas** no Meio-Oeste/Nordeste (ex.: uma perto de **St. Louis**,
+    cidade pequena e segura, campus amplo, vários esportes; outras em **Michigan** e
+    **Pensilvânia**). Lição de condução: **perguntar o teto de investimento cedo** —
+    ele elimina destinos "de vitrine" (Flórida) e direciona a busca. Estados com
+    **muitos brasileiros** (ex.: Michigan) podem pesar contra para quem quer
+    imersão.
+  - **Busca de escola por interesse:** o sistema de escolas permite filtrar por
+    **esporte** (no relato, ~188 escolas com vôlei feminino) e por áreas de
+    interesse (ex.: agrárias/animais, idiomas como japonês). A Cibele pode
+    perguntar **esporte, hobbies e área de interesse** na qualificação — isso vira
+    critério de busca do consultor.
+  - **Timing para embarque em agosto:** **iniciar documentação em janeiro (antes do
+    carnaval)** e **matrícula em fevereiro/março** do ano de embarque; a **feira da
+    CI em março** pode ter condições especiais (⚠️ a Cibele não promete condição —
+    ver pendência da feira de março/2027).
 - ⚠️ **A ESCLARECER:** a reunião de 09/09/2026 cita as operadoras J-1 como
   **"SMG"** (preferida, mais suporte) e **"Setuza"** — nomes que não batem
   com as operadoras já registradas (**Izy** e **Cetusa**, reunião 06/08/2026).
@@ -3105,6 +3144,12 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **High School EUA — visto F (reunião de 30/11/2026):** (a) a variação
+  **"semi-escolha" (catálogo de ~4–5 escolas)** não aparece com esse nome no descritivo
+  oficial (que fala em F-1, F-1 AX, privadas e BX) — confirmar a qual modalidade oficial
+  corresponde. (b) Confirmar a grafia das escolas católicas citadas (perto de St. Louis,
+  Michigan e Pensilvânia) antes de virarem referência na base de escolas. (c) Confirmar
+  a regra do **IB a partir de 2 anos de programa**.
 - [ ] ⚠️ **Austrália — casal migrando (reunião de 30/11/2026; ver
   `produto-trabalhar-e-estudar.md` › Casal com objetivo de migrar — Perth):** (a) as
   **regras de visto de dependente mudaram em novembro/2026** (o lead ouviu que só
@@ -3379,6 +3424,15 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-01** — **Granola (1 reunião de atendimento, anonimizada).** Seção 2 › High
+  School nos EUA ganhou o bloco **Reunião de 30/11/2026 — visto F quando a família quer
+  escolher**: J (subsidiado, sem escolha) × F em três variações (sem escolha,
+  semi-escolha com catálogo de ~4–5 escolas, com escolha), critério por perfil (privada
+  + casa de família, católica, pública, boarding), IB a partir de 2 anos (⚠️ consultor),
+  teto de investimento como filtro (Flórida fora da faixa de ~R$145–150 mil), busca de
+  escola por esporte/interesse e timing (documentação em janeiro, matrícula fev/mar,
+  feira de março). Pendência nova: nomes das escolas e variação "semi-escolha" no
+  descritivo oficial. Sem alteração no prompt.
 - **2026-11-30** — **Granola (4 reuniões, anonimizadas).** (1) `produto-trabalhar-e-
   estudar.md` › Austrália ganhou **Casal com objetivo de migrar — Perth**: inglês longo
   (36–48 sem.) como 1º visto, renovação com um no curso superior e o outro dependente,
