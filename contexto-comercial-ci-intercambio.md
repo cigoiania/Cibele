@@ -669,6 +669,61 @@ fechando com ~14 meses de antecedência (caso real anonimizado — Granola,
 - **Follow-up:** retorno agendado em data definida (início de dezembro), já
   com os preços de dezembro, para avançar com a matrícula.
 
+**Adolescente de 16 anos, 5–6 meses no 1º semestre, inglês já avançado —
+Malta × High School Canadá × curso de inglês + francês em Montreal (caso real
+anonimizado — Granola, 03/12/2026):**
+- **Perfil e objetivo:** aluna do 3º ano do Ensino Médio, inglês já em nível
+  **C1** (francês iniciante), foco em vestibular de faculdade concorrida; quer
+  **5 a 6 meses** fora, embarcando **depois do aniversário** (fim de fevereiro)
+  e **voltando até agosto** para o cursinho. Tem **parente morando no destino**.
+- **Modo de conduzir (a Cibele pode usar a lógica):** o consultor partiu da
+  **janela de datas** da família (quando pode sair, quando precisa voltar) e
+  foi **descartando opções pelo calendário e pela idade**, explicando o porquê
+  de cada uma — e deixou uma porta aberta para o futuro em vez de só dizer "não".
+  - **Malta descartada para menor em estadia longa:** pelo que foi dito na
+    reunião, menor de 18 só fica até **~3 meses**; o visto de longa duração
+    exige **18 anos**. Sugestão dada: **voltar a Malta depois dos 18**, nas
+    férias da faculdade, no verão europeu. ⚠️ ver Pendências (regra de idade/
+    duração em Malta).
+  - **High School no Canadá descartado pelo calendário:** o semestre
+    **começa obrigatoriamente em janeiro/fevereiro** (antes da data em que a
+    aluna podia sair); a escola de melhor custo-benefício em **Winnipeg** já
+    estava **sem vaga para janeiro**; e o processo (documentação, exames
+    médicos, vacinas, redação) não caberia no prazo. Referência citada: ~**R$ 60
+    mil o semestre, sem aéreo** (⚠️ consultor — a base traz R$ 80–85 mil como
+    referência **total** do semestre, com passagem e gastos; não são números
+    comparáveis diretamente).
+  - **Caminho escolhido — curso de inglês + francês no Canadá (Montreal):**
+    para quem **já tem inglês avançado**, combinar **dois idiomas** (francês de
+    manhã, inglês à tarde) aproveita o Canadá bilíngue e dá um ganho novo além
+    do inglês. Duração de **20 semanas** (~5 meses), embarque no fim de
+    fevereiro com aulas a partir de 1º de março, retorno em meados de julho.
+- **Hospedagem com parente no destino (⚠️ consultor):** a aluna ficaria com a
+  parente (modalidade "self-placement", sem acomodação contratada pela CI). Para
+  menor, foi dito que a parente precisa ter **passaporte canadense** e **assinar
+  carta de custódia**. ⚠️ ver Pendências ("Self-placement").
+- **Visto:** como a aluna **já tinha visto americano**, a entrada seria por
+  **eTA** — mesma dica de processo já registrada para Toronto. ⚠️ tipo de
+  autorização para curso de 20 semanas e para menor = sempre o consultor.
+- **Orçamento (⚠️ consultor):** referência da reunião ~R$ 28 mil (inglês) +
+  ~R$ 26 mil (francês) ≈ **R$ 54 mil nos cursos**, passagem estimada à parte
+  (~R$ 7 mil); **hospedagem e despesas pessoais não incluídas**. Link de
+  orçamento enviado pelo WhatsApp com todas as opções e datas no mesmo link.
+- **Seguro viagem:** reforça a regra já registrada — **seguro de cartão não vale
+  para estadias acima de ~60 dias**; seguro viagem é obrigatório.
+- **Escola/vida escolar no Brasil:** a família precisava alinhar com a escola
+  daqui como tratar as notas do semestre fora (para não prejudicar o vestibular)
+  — é a família que resolve com a escola; a Cibele não orienta sobre isso.
+- **Próximo passo:** decisão em família (os dois responsáveis) antes de seguir
+  para documentação e matrícula.
+- **O que a Cibele pode falar:** que o Canadá permite estudar **inglês e/ou
+  francês** (sempre perguntar o idioma — Canadá é de pergunta obrigatória), que
+  para quem já tem inglês avançado um **segundo idioma** é uma opção, que o High
+  School no Canadá tem **datas de início fixas** (então o calendário da família
+  importa) e que seguro de cartão não cobre estadias longas. **⚠️ Consultor:**
+  regras de idade/duração em Malta, vagas de escola, valores, visto/eTA,
+  hospedagem com parente e carta de custódia.
+
 ### Curso de idioma EUA — adulto com filho (programa família) · estudar inglês para depois mirar visto de trabalho (⚠️ consultor)
 
 > Origem: aprendizado de reunião (Granola, 2026-11-03), anonimizado. **Valores
@@ -3144,6 +3199,16 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Reunião de 03/12/2026 (adolescente, Malta × Canadá):** (a) **Malta para
+  menor de 18:** foi dito que menor só fica até ~3 meses e que o visto de longa duração
+  exige 18 anos — confirmar a regra oficial antes de a Cibele usar (hoje a base só traz
+  idade mínima por escola/acomodação). (b) **Hospedagem com parente no destino
+  (self-placement) em curso de idioma para menor:** exigência de passaporte canadense do
+  parente + carta de custódia — confirmar se é regra da escola/imigração e se a CI
+  oferece isso como modalidade (ver também a pendência de "Self-placement"). (c)
+  **High School Canadá:** confirmar se o início é mesmo só jan/fev para o semestre (a
+  base registra janelas de janeiro ou setembro) e a referência de ~R$ 60 mil/semestre
+  sem aéreo × R$ 80–85 mil total.
 - [ ] ⚠️ **High School EUA — visto F (reunião de 30/11/2026):** (a) a variação
   **"semi-escolha" (catálogo de ~4–5 escolas)** não aparece com esse nome no descritivo
   oficial (que fala em F-1, F-1 AX, privadas e BX) — confirmar a qual modalidade oficial
@@ -3424,6 +3489,15 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-03** — **Granola (1 reunião de atendimento, anonimizada; outra de 01/12
+  segue sem nota).** Seção 2 › Cursos de Idioma — referência de escolas por destino
+  ganhou o caso **adolescente de 16 anos, 5–6 meses, inglês C1**: condução pela janela
+  de datas descartando opções com explicação (Malta inviável para menor em estadia
+  longa; High School Canadá inviável pelo calendário/vagas), caminho **inglês + francês
+  em Montreal** (20 semanas, francês de manhã/inglês à tarde), hospedagem com parente
+  (carta de custódia), eTA via visto americano, referência de orçamento e reforço do
+  seguro (cartão não cobre >60 dias). 3 pontos viraram pendência. Sem alteração no
+  prompt.
 - **2026-12-01** — **Granola (1 reunião de atendimento, anonimizada).** Seção 2 › High
   School nos EUA ganhou o bloco **Reunião de 30/11/2026 — visto F quando a família quer
   escolher**: J (subsidiado, sem escolha) × F em três variações (sem escolha,
