@@ -3066,6 +3066,41 @@ consultor percorre com o aluno; a Cibele não conduz pós-venda — acolhe e enc
 - **Passeios:** o consultor pode indicar/reservar passeios por plataformas parceiras
   (ex.: Rotorua, Hobbiton, observação de baleias) — gancho de relacionamento.
 
+**Reunião de pré-embarque — curso de idioma curto em Londres (jovem adulto, inverno,
+chegando de outro país europeu):**
+
+_Fonte: reunião de pré-embarque (Granola, 04/12/2026), anonimizada. Complementa o
+checklist da Nova Zelândia acima (não repete o que já está lá: passaporte + seguro no
+1º dia, marcação de assento, lembrete de portal). A Cibele não conduz pós-venda —
+acolhe e encaminha ao consultor._
+
+- **Pasta de documentos impressa** (o consultor monta junto com o aluno): passagem
+  do trecho até o destino do curso (inclusive voo interno na Europa, quando o aluno
+  chega de outro país), **voucher do hotel** das noites antes da acomodação, **LOA**
+  (carta de aceitação da escola), carta da escola usada para a **ETA do Reino Unido**
+  (ETA emitida antes) e **invoice com a confirmação da acomodação**.
+- **Acomodação começa 1 dia antes do curso** (chega no domingo, aula na segunda).
+  As **orientações de entrada na acomodação** podem chegar **só ~4–5 dias antes** do
+  início — normal, não é motivo de alarme; combinar **lembrete para checar o e-mail**.
+- **Retirada na agência antes do embarque:** marcar uma data limite (alguns dias antes
+  do voo) para o aluno buscar a **documentação impressa** e o **kit** (doleira,
+  adaptador de tomada, pochete).
+- **Seguro viagem ainda não contratado + seguro de cartão de categoria alta do
+  responsável:** cobertura do cartão para o destino é **incerta** → reforça a regra da
+  Seção 2 (seguro próprio por **credenciamento**, acionável por terceiros, **sem
+  pagamento antecipado**). O consultor envia o **orçamento por link** e alinha com
+  **quem paga** (ex.: o pai), não só com o aluno.
+- **Teste de nivelamento:** se já foi feito na matrícula, a escola **pode pedir um novo
+  teste por e-mail** antes do início — orientar o aluno a ficar atento.
+- **Fins de semana livres → roteiro de viagens (gancho de relacionamento):** com ~4
+  semanas de curso em Londres, o consultor mapeia os fins de semana e monta o roteiro
+  junto com o aluno — ex.: **Manchester + Liverpool** (bate-volta de trem), **Bruxelas**
+  (2 noites, trem saindo de Londres) e **Amsterdã** (voo direto recomendado; esticar
+  emendando a segunda-feira). Hospedagem combinada pelo perfil (quarto individual ou
+  hostel com quarto pequeno e banheiro privativo). O aluno envia **prints das atrações
+  de interesse** e o consultor fecha trens, voos e atrações. ⚠️ Montagem e valores são
+  do consultor/turismo — a Cibele só menciona que a CI ajuda a planejar.
+
 ## 11. Ferramentas / Sistemas Internos
 
 ### Leitura da ficha do lead no CRM
@@ -3489,6 +3524,13 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-04** — **Granola (1 reunião de pré-embarque, anonimizada).** Seção 10 ganhou
+  o bloco **Reunião de pré-embarque — curso de idioma curto em Londres**: pasta de
+  documentos impressa (passagem do trecho, voucher de hotel, LOA, carta da ETA, invoice
+  da acomodação), acomodação 1 dia antes do curso com orientações chegando ~4–5 dias
+  antes, retirada do kit na agência, seguro de cartão do responsável × seguro próprio
+  (alinhar com quem paga), possível novo teste de nivelamento por e-mail e roteiro de
+  fins de semana como gancho de relacionamento. Sem alteração no prompt.
 - **2026-12-03** — **Granola (1 reunião de atendimento, anonimizada; outra de 01/12
   segue sem nota).** Seção 2 › Cursos de Idioma — referência de escolas por destino
   ganhou o caso **adolescente de 16 anos, 5–6 meses, inglês C1**: condução pela janela
