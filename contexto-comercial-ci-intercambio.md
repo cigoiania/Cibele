@@ -575,6 +575,37 @@ imersão, caso real anonimizado — Granola, 17/11/2026):**
   combinar **data para o retorno** (ligação de feedback) e enviar
   **simulações de passagem** — mantém o lead aquecido até o prazo da promoção.
 
+**Reino Unido — Brighton, 2 semanas de curso intensivo em julho, aluna menor
+de idade (contrato com dados dos pais), caso real anonimizado — Granola,
+07/12/2026):**
+- **Escola e programa:** **Kings Brighton**, **Programa Intensivo de Inglês**
+  **sem o Discovery** (sem o pacote de atividades/excursões — ver Discovery
+  Brighton acima). Referência do formato: ~4 h/dia, aulas até ~15h de segunda
+  a quinta, **28 lições/semana (~21 h)**, turmas internacionais de **até 12
+  alunos**, aulas dinâmicas (gramática, vocabulário, listening, writing,
+  conversação, liderança). ⚠️ Grade e horários exatos = consultor/escola.
+- **Embarque ~2 dias antes do início do curso** (início num domingo/segunda,
+  chegada na sexta) — dá tempo de descansar e se instalar.
+- **Acomodação — argumento de decisão:** a família escolheu a **residência
+  on-campus** (quarto individual com banheiro privativo, **café da manhã e
+  almoço inclusos**) porque a aluna **mora e estuda no mesmo prédio**, sem
+  deslocamento. A **casa de família foi descartada** pelo deslocamento de **30
+  a 45 min** até a escola. Para menor em estadia curta, "sem deslocamento" é
+  um argumento forte de segurança para os pais — a Cibele pode citar a
+  existência das duas opções e esse critério; disponibilidade e valor =
+  consultor.
+- **Composição do orçamento (ordem de grandeza — ⚠️ referência interna, não
+  é cotação; a Cibele não repassa número):** programa + residência **~R$ 15
+  mil** · passagem aérea com conexão na Europa **~R$ 10 mil** (julho é alta
+  temporada) · **transfer só na chegada** incluído · **seguro viagem** (~R$ 600
+  para 2 semanas, com cobertura acionável por terceiros) → **~R$ 27 mil**, mais
+  **R$ 7–8 mil de bolso** recomendados para passeios e despesas locais.
+- **Fechamento:** consultor envia por WhatsApp a lista de **dados cadastrais
+  da aluna e dos pais** para gerar o contrato (menor de idade). **Formas de
+  pagamento apresentadas:** **30% de entrada + restante em boleto à vista**, ou
+  **12x no cartão com pequeno acréscimo** — ⚠️ consultor confirma a condição
+  vigente (ver Pendências › Cartão 10x × 12x).
+
 **Malta — jovem de 17 anos (faz 18 antes do embarque), 3 semanas em julho,
 caso real anonimizado — Granola, 24/11/2026):**
 - **Perfil e objetivo:** intercâmbio de férias como **presente de 18 anos**,
@@ -3234,6 +3265,15 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Irlanda × Austrália × Nova Zelândia (reunião de 07/12/2026; ver
+  `produto-trabalhar-e-estudar.md` › Irlanda × Austrália × Nova Zelândia):** (a) **Austrália
+  sem passaporte válido:** o consultor ia confirmar com o time de vistos o que pode ser
+  adiantado antes de o passaporte ficar pronto. (b) **Nova Zelândia:** confirmar as
+  referências citadas (comprovação ~R$ 80 mil, taxa ~1/3 da australiana) — ainda não há
+  fonte oficial na base. (c) **Acomodação inicial abaixo de 4 semanas** (família pediu 3
+  semanas em quarto duplo de residência) — confirmar quais acomodações aceitam. (d) O
+  **reembolso da taxa de visto australiano em caso de negativa** foi citado de novo
+  (2ª reunião) — reforça a pendência do casal de Perth, abaixo.
 - [ ] ⚠️ **Reunião de 03/12/2026 (adolescente, Malta × Canadá):** (a) **Malta para
   menor de 18:** foi dito que menor só fica até ~3 meses e que o visto de longa duração
   exige 18 anos — confirmar a regra oficial antes de a Cibele usar (hoje a base só traz
@@ -3524,6 +3564,17 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-07** — **Granola (2 reuniões de atendimento, anonimizadas).** (1)
+  `produto-trabalhar-e-estudar.md` › Austrália ganhou o bloco **Irlanda × Austrália × Nova
+  Zelândia — jovem de 18 anos, inglês básico**: como comparar os três destinos (entrada
+  simples × investimento maior com melhor longo prazo × meio-termo), cidades, turno pelo
+  perfil (tarde para quem quer trabalhar à noite), ILSC para jovem, passaporte como
+  relógio do embarque e ordem de grandeza interna. "Aprovação garantida" foi
+  explicitamente vetado para a Cibele. (2) Seção 2 › Cursos de Idioma ganhou o caso
+  **Brighton, 2 semanas de intensivo em julho (aluna menor)**: Kings Brighton sem
+  Discovery, residência on-campus × casa de família pelo deslocamento, composição do
+  orçamento e formas de pagamento (30% + boleto à vista × 12x). Nova pendência com 4
+  itens. Sem alteração no prompt.
 - **2026-12-04** — **Granola (1 reunião de pré-embarque, anonimizada).** Seção 10 ganhou
   o bloco **Reunião de pré-embarque — curso de idioma curto em Londres**: pasta de
   documentos impressa (passagem do trecho, voucher de hotel, LOA, carta da ETA, invoice

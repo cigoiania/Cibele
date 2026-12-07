@@ -466,6 +466,74 @@ desenha um **plano em etapas** (inglês → curso superior/VET) e que a escolha 
 cidade e escola leva em conta trabalho e perfil. **Valores, comprovação, regras de
 dependente e renovação = ⚠️ consultor/time de vistos.**
 
+### Irlanda × Austrália × Nova Zelândia — jovem de 18 anos, inglês básico, 1ª experiência (Granola 07/12/2026)
+
+_Fonte: reunião de atendimento anonimizada — jovem recém-saída do ensino médio,
+inglês só escolar, nunca trabalhou formalmente, perfil independente (quer se
+sustentar), objetivo de evoluir o inglês, decidir carreira e talvez fazer
+graduação fora no futuro. A mãe participou da decisão._
+
+**Como o consultor conduziu (modo de comparar os três destinos):**
+- **Irlanda — "entrada mais simples, mas com teto":** sem análise prévia de visto
+  no Brasil (o visto é feito **na Irlanda** com matrícula + comprovação — ver
+  Irlanda › Visto, abaixo); taxa do IRP ~EUR 300; comprovação na faixa de **~R$
+  40–50 mil** (equivale aos EUR 6.665 oficiais); **passagem de ida e volta
+  obrigatória**; renovações limitadas (**~2 anos no total**, os 3 ciclos).
+  Contras usados com honestidade: **muitos brasileiros** (pode atrasar o inglês),
+  **custo de vida alto e moradia difícil em Dublin**. ⚠️ A reunião usou "aprovação
+  garantida" — **a Cibele nunca diz isso** (regra de não cravar visto).
+- **Austrália — "investimento maior na entrada, melhor no longo prazo":** visto
+  **com análise** e taxa alta (**~R$ 10 mil**), **comprovação ~R$ 120 mil** para
+  visto de 1 ano ou mais, **risco de negativa**, **passagem só de ida** permitida,
+  possibilidade de **visto de ~2 anos combinando inglês + VET** (o visto longo
+  único sai mais barato que renovar — ver comparativo abaixo). Argumentos: melhor
+  qualidade de vida, **salário mínimo maior**, estrutura de suporte; **em ~2 anos
+  sai mais barato que a Irlanda** (gasto mensal menor e salário maior). CI como
+  maior agência brasileira no país.
+- **Nova Zelândia — meio-termo:** comprovação menor (**~R$ 80 mil**), taxa
+  consular em torno de **1/3 da australiana**, boa qualidade de vida e custo geral
+  mais acessível. ⚠️ Valores de NZ ainda não estão na base oficial — consultor.
+- **Cidades (como apresentar):** Irlanda — **Dublin** (mais trabalho, deslocamento
+  de 45 min a 1h10), **Galway** (perfil mais dedicado, boa vivência), **Cork**
+  (muitos brasileiros, menos recomendada). Austrália — **Brisbane** (clima parecido
+  com o do Brasil, praias perto, equipe CI forte — recomendação principal para esse
+  perfil), **Melbourne** (mais fria, dinâmica, muitos estudantes), **Adelaide**
+  (cidade de negócios, menos turística).
+- **Turno pelo perfil:** foi recomendado **turno da tarde** porque a aluna é
+  "noturna" e pode trabalhar à noite (remuneração maior). Isso complementa — não
+  contradiz — a regra geral de que **manhã** costuma ser a recomendação na Irlanda:
+  **o turno é escolhido pelo perfil**. Troca de turno depois é possível **pagando a
+  diferença e conforme vaga**.
+- **Escola por perfil:** para **jovem de 18 anos**, a **ILSC** foi a mais
+  recomendada (maior suporte à CI, rede com unidades em Brisbane, Melbourne e Perth
+  e em Dublin — segurança pela idade). Na Irlanda foram cotadas também Galway
+  Cultural Institute, Emerald, English Path e International House. Na Austrália, um
+  **certificado em negócios/empreendedorismo** foi apresentado como progressão
+  acadêmica após o inglês.
+- **Ordem de grandeza (⚠️ referência interna, não é cotação):** 6 meses —
+  Irlanda (Dublin) curso + 1º mês de acomodação **~R$ 25–30 mil** + gastos **~R$ 6
+  mil/mês**; Austrália (Brisbane) **~R$ 30 mil** + gastos **~R$ 4 mil/mês**; visto
+  de 2 anos na Austrália (inglês + VET) **+~R$ 32–33 mil**. Acomodação pedida pela
+  família na Irlanda: **quarto duplo em residência estudantil**.
+- **Passaporte é o relógio do embarque:** passaporte vencido → a Austrália **não
+  permite iniciar a aplicação sem passaporte válido**, e o visto leva **~2 meses**;
+  a Irlanda permite embarcar **~1 mês** após o passaporte em mãos. Na reunião isso
+  virou: Irlanda a partir de abril × Austrália a partir de maio. ⚠️ O que dá para
+  adiantar sem passaporte está em Pendências.
+- **Suporte CI usado como argumento (a Cibele pode falar):** chip de internet,
+  transfer de chegada (contratado), orientação online, grupos de alunos, workshops
+  de currículo e entrevista, suporte em português.
+- **Pós-reunião:** orçamentos enviados por **link no WhatsApp com todos os cenários
+  mostrados em tela**; a família compara as escolas e marca nova reunião.
+
+**O que a Cibele pode falar:** que os três destinos têm perfis diferentes (Irlanda
+com entrada mais simples e mais brasileiros; Austrália com investimento inicial e
+comprovação maiores, mas melhor relação no longo prazo; Nova Zelândia no meio), que
+o turno e a cidade são escolhidos pelo perfil e que **passaporte válido é o primeiro
+passo**. **Valores, comprovação, taxas, prazos e chance de visto = ⚠️ consultor/time
+de vistos.** Reembolso de taxa em caso de negativa continua **não confirmado** (ver
+Pendências em `contexto-comercial-ci-intercambio.md`) — a Cibele não promete.
+
 ### Estudo e Trabalho — comparativo de programas e cursos profissionalizantes
 (caso real anonimizado, Granola 23/09/2026)
 
