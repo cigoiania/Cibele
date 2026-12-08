@@ -3265,6 +3265,16 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Austrália × Nova Zelândia (reunião de 08/12/2026; ver
+  `produto-trabalhar-e-estudar.md` › Austrália × Nova Zelândia — adulto do interior):**
+  (a) **Comprovação financeira da NZ divergente:** em 08/12 foi citado **~R$ 6 mil/mês
+  (~R$ 42 mil para 7 meses)**; em 07/12, **~R$ 80 mil** — confirmar a regra oficial
+  (valor mensal × duração) antes de qualquer uso. (b) **Seguro obrigatório da NZ** ficou
+  fora do orçamento apresentado (~R$ 4–5 mil) — confirmar se o orçamento padrão da NZ já
+  deve incluí-lo. (c) **Módulo de inglês para aviação (LSI Auckland)** — confirmar
+  existência, duração e pré-requisitos. (d) **Reembolso da taxa de visto em caso de
+  negativa** citado pela 3ª vez (perfil pré-aprovado) — reforça a pendência do casal de
+  Perth, abaixo; o time precisa decidir se vira regra que a Cibele pode citar.
 - [ ] ⚠️ **Irlanda × Austrália × Nova Zelândia (reunião de 07/12/2026; ver
   `produto-trabalhar-e-estudar.md` › Irlanda × Austrália × Nova Zelândia):** (a) **Austrália
   sem passaporte válido:** o consultor ia confirmar com o time de vistos o que pode ser
@@ -3564,6 +3574,16 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-08** — **Granola (1 reunião de atendimento, anonimizada).**
+  `produto-trabalhar-e-estudar.md` › Austrália ganhou o bloco **Austrália × Nova Zelândia —
+  adulto do interior, inglês intermediário, estudar e trabalhar sem plano de imigrar**:
+  condução começando pelo perfil de visto, NZ como alternativa mais viável no bolso (taxa
+  de visto e comprovação menores), duração amarrada ao visto, gancho de carreira (módulo
+  de inglês para aviação), conferir se o seguro está no pacote, cartão em 12x para manter
+  saldo para a comprovação (somável com familiar direto), **sem matrícula antes da
+  pré-análise do time de vistos** e documentos dessa pré-análise, prazo de ~4 meses,
+  processo online para quem mora fora. Nova pendência com 4 itens (inclui divergência da
+  comprovação da NZ). Sem alteração no prompt.
 - **2026-12-07** — **Granola (2 reuniões de atendimento, anonimizadas).** (1)
   `produto-trabalhar-e-estudar.md` › Austrália ganhou o bloco **Irlanda × Austrália × Nova
   Zelândia — jovem de 18 anos, inglês básico**: como comparar os três destinos (entrada

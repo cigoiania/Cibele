@@ -534,6 +534,71 @@ passo**. **Valores, comprovação, taxas, prazos e chance de visto = ⚠️ cons
 de vistos.** Reembolso de taxa em caso de negativa continua **não confirmado** (ver
 Pendências em `contexto-comercial-ci-intercambio.md`) — a Cibele não promete.
 
+### Austrália × Nova Zelândia — adulto do interior, inglês intermediário, estudar e trabalhar sem plano de imigrar (Granola 08/12/2026)
+
+_Fonte: reunião de atendimento anonimizada — adulto jovem que mora no interior (longe
+de Goiânia, embarca por Brasília), inglês intermediário, quer estudar e trabalhar por
+alguns meses **sem intenção de ficar** no exterior; o inglês também destrava um plano
+de carreira no Brasil (formação técnica que exige inglês). Histórico profissional com
+vínculos formais e contrato atual terminando no fim do ano — o "momento de virada"
+que motivou o intercâmbio._
+
+**Como o consultor conduziu:**
+- **Começou pelo perfil de visto, não pelo preço:** mapeou formação, vínculos de
+  trabalho registrados, empresa própria e o motivo do timing (fim de contrato). Esse
+  histórico **fortalece a análise de visto** — mas quem avalia é o time de vistos;
+  ⚠️ a Cibele **não** julga se o perfil "passa".
+- **Apresentou a Austrália primeiro e a Nova Zelândia como alternativa mais viável
+  para o bolso:** a Austrália tem programa e acomodação parecidos, mas a **taxa de
+  aplicação do visto é alta** e a **comprovação financeira é maior**; a Nova Zelândia
+  tem **taxa de visto bem menor** e comprovação menor — o lead terminou a reunião
+  mais inclinado à NZ. Mesmo raciocínio de "NZ como meio-termo / melhor ponto de
+  partida" já registrado (07/12 acima e Seção 2 de `contexto-comercial`).
+- **Duração amarrada ao visto:** na Austrália, curso de **no mínimo 24 semanas** para
+  um visto de **até ~8 meses**; na NZ, ~7 meses de inglês geral (Auckland, **LSI**). ⚠️
+  regras exatas de duração × visto = consultor/time de vistos.
+- **Gancho de objetivo de carreira:** na NZ foi apresentada a possibilidade de fechar
+  o curso com **1 mês de inglês para aviação** (módulo específico) — ligar o programa
+  ao objetivo profissional do lead foi o que mais engajou. ⚠️ disponibilidade do
+  módulo = consultor/escola.
+- **Composição do orçamento mostrada em blocos:** programa (curso + acomodação; na
+  Austrália também seguro OSHC, assessoria de visto e material) · passagem · **taxa
+  do visto** · **comprovação financeira**. Na **NZ o seguro obrigatório não estava
+  incluso** no orçamento e precisou ser somado à parte — conferir sempre se o seguro
+  está dentro do pacote antes de comparar destinos.
+- **Ordem de grandeza (⚠️ referência interna, não é cotação):** Austrália — programa
+  ~R$ 37 mil (~R$ 39–40 mil em 12x no cartão), taxa de visto ~R$ 12 mil, comprovação
+  ~R$ 10 mil/mês (~R$ 80 mil para 8 meses); NZ — programa ~R$ 31 mil (residência
+  estudantil, quarto individual) + seguro obrigatório ~R$ 4–5 mil, comprovação ~R$ 6
+  mil/mês (~R$ 42 mil para 7 meses); passagem ~R$ 7–8 mil só ida ou ~R$ 12 mil ida e
+  volta para os dois destinos. ⚠️ A comprovação da NZ diverge da citada em 07/12
+  (~R$ 80 mil) — ver Pendências.
+- **Estratégia de caixa × comprovação (reforça a da Seção 9 › câmbio e parcelamento):**
+  pagar o programa **no cartão em 12x** para **manter o saldo em conta**, porque o que
+  conta para o consulado é **dinheiro em conta**; gasto no cartão não aparece como
+  saldo. A comprovação pode ser **somada com familiar direto** (pais, irmãos, avós). ⚠️
+  composição aceita = time de vistos.
+- **Sem matrícula antes do visto analisado:** o consultor reforçou que a CI **não
+  efetua a matrícula sem a aprovação prévia do time de vistos** (análise de perfil
+  gratuita). Próximo passo prático: a pré-venda coleta **imposto de renda, extratos
+  bancários, documentos da empresa (CNPJ) e contratos de trabalho** para a
+  pré-análise. ⚠️ O "ressarcimento da taxa em caso de negativa" foi citado de novo
+  (3ª reunião) — **continua não confirmado**; a Cibele não promete.
+- **Prazo:** embarque ideal em **~4 meses** (abril para uma conversa em dezembro);
+  embarcar antes foi tratado como **arriscado pelo prazo de análise do visto**.
+- **Lead de outra cidade:** processo **pode ser todo online**; a visita ao escritório
+  (Jardim Goiás) foi sugerida para a **orientação pré-embarque**.
+- **Pós-reunião:** envio de **link com resumo e orçamentos dos dois destinos**
+  (incluindo comprovações e médias discutidas).
+
+**O que a Cibele pode falar:** que a Austrália e a Nova Zelândia são opções para
+estudar e trabalhar; que a NZ costuma ter **investimento de entrada menor** (visto e
+comprovação) e a Austrália, maior; que existe uma **análise de perfil gratuita com o
+time de vistos antes de fechar**; que o processo pode ser feito **online** para quem
+mora fora de Goiânia; e que vale ligar o curso ao objetivo de carreira do lead.
+**Valores, taxas, comprovação (quanto, de quem, em que forma), duração × visto,
+módulos específicos e prazos = ⚠️ consultor/time de vistos.**
+
 ### Estudo e Trabalho — comparativo de programas e cursos profissionalizantes
 (caso real anonimizado, Granola 23/09/2026)
 
