@@ -700,6 +700,79 @@ fechando com ~14 meses de antecedência (caso real anonimizado — Granola,
 - **Follow-up:** retorno agendado em data definida (início de dezembro), já
   com os preços de dezembro, para avançar com a matrícula.
 
+**Malta para adulta profissional, 4–5 semanas, com foco em praia e
+experiências — setembro × outubro (caso real anonimizado — Granola,
+09/12/2026):**
+- **Perfil e objetivo:** adulta do interior, profissional em transição de
+  carreira, viajando sozinha nas férias do trabalho; já entende bem o inglês e
+  quer **melhorar a pronúncia**; quer **praia, parte cultural e companhia**.
+  Prefere **aulas pela manhã** (rotina, sono). Chegou já tendo pesquisado
+  escolas por indicação de amiga e por conta própria.
+- **Modo de conduzir — a data é decidida pelo objetivo (a Cibele pode usar):**
+  - A lead queria embarcar em **outubro** (data das férias). Como o foco era
+    **praia e experiências**, o consultor recomendou **antecipar para o início
+    de setembro**: em Malta, **a temporada de verão (praias, eventos,
+    festas) termina em setembro** — em meados de outubro já não há quase nada,
+    pela vivência do próprio consultor no destino. A lead ficou aberta a
+    reorganizar as férias.
+  - Lição de condução: **quando o objetivo do lead e a data escolhida não
+    combinam, mostrar isso com honestidade** e deixar a decisão com ele —
+    melhor do que vender uma viagem que vai frustrar.
+- **Critério prático que filtrou as escolas: garantia de aula pela manhã.**
+  Nem toda escola **garante** o turno da manhã; quem tem rotina definida
+  (sono, trabalho remoto, etc.) deve perguntar isso. Na reunião: IELS, English
+  Path e ACE foram descritas como garantindo manhã; a Positive Language **não
+  garantia** e foi descartada por isso; a Berlitz não foi recomendada. A lead
+  terminou preferindo **IELS (Sliema) + acomodação a ~8 min a pé** (quarto
+  duplo de padrão hotel com banheiro privativo, cozinha compartilhada grande,
+  piscina no topo); alternativa equivalente em preço: **English Path + Campus
+  Hub** (quarto twin com banheiro privativo, vivência de campus, mais afastado).
+  O consultor reforçou que **as escolas de Malta são muito parecidas na
+  experiência** — a diferença está no tamanho, no cuidado com o aluno e no
+  professor. ⚠️ A garantia de manhã por escola/pacote **é do tarifário da
+  época** — o consultor confirma (ficou de checar no pacote da IELS).
+- **Comparação com acomodação de concorrente:** a lead tinha recebido proposta
+  de outra agência com **prédio só de brasileiros e quartos com beliche para
+  4** e descartou. Argumento útil (sem citar concorrente pelo nome): **perguntar
+  ao lead se quer imersão ou turma de brasileiros** e mostrar quarto/banheiro
+  da acomodação proposta.
+- **Duração: comprar o total de uma vez sai mais barato** — fechar **5
+  semanas direto** ficou **~R$ 600–700 mais barato** do que fechar 4 e
+  estender 1 depois (referência interna, ⚠️ consultor confirma por escola). A
+  Cibele pode dizer, de forma geral, que **estender depois costuma custar mais
+  do que já fechar a duração completa**, sem citar valores.
+- **Composição do orçamento total (modo de conduzir):** o consultor montou a
+  viagem inteira, item por item, para a lead enxergar o custo real —
+  **curso + acomodação**, **seguro**, **passagem com bagagem** (sem bagagem é
+  inviável para 4–5 semanas), **alimentação mínima**, **passeios/viagens** e
+  **dinheiro de bolso** (quanto mais, melhor a experiência; passeios extras
+  como Sicília e esportes aquáticos encarecem). Referência interna da reunião
+  (setembro/2027, 4 semanas): **total na casa de ~R$ 40 mil**, sendo
+  ~R$ 13,5 mil curso + acomodação e ~R$ 9,5–10,5 mil de passagem com bagagem e
+  stopover — **não informar ao lead**; valores são do consultor.
+- **Passagem e stopover (⚠️ consultor):** Malta **não tem voo direto do
+  Brasil** (conexões comuns: Roma, Lisboa, Madri, Munique). Sugestão dada:
+  **stopover de alguns dias em outra cidade europeia na volta** (no caso,
+  Madri, com bate-volta a cidade próxima), saindo de Malta ao fim do curso.
+  Acompanhar preço de passagem com **4–6 meses de antecedência**. A Cibele pode
+  dizer que **não há voo direto** e que **dá para incluir uma parada em outra
+  cidade europeia**, encaminhando a cotação ao consultor.
+- **Fechamento (⚠️ consultor):** **30% de entrada** confirma a matrícula; o
+  restante é flexível (boleto parcelado, pagamento em euro) ou **12x no cartão
+  com taxa** — condição vigente confirmada pelo consultor (ver Pendências ›
+  Cartão 10x × 12x). Próximo passo combinado: **reunião online com a
+  representante da escola** antes da matrícula, com a intenção de **fechar
+  ainda em 2026**. ⚠️ Lembrete da regra geral: vale o **tarifário do ano da
+  viagem** salvo confirmação da escola — a Cibele **não promete** que fechar
+  agora congela o preço (ver bloco "Malta em janeiro" acima).
+- **O que a Cibele pode falar:** que o verão de Malta (praias, eventos) vai
+  até **setembro** e que outubro já é fim de temporada; que vale perguntar se
+  a escola **garante aula de manhã** quando o lead tem preferência de turno;
+  que não há voo direto e é possível fazer parada em outra cidade; que estender
+  depois costuma sair mais caro. **⚠️ Consultor:** escola, acomodação,
+  garantia de turno por pacote, valores, passagem, câmbio e condições de
+  pagamento.
+
 **Adolescente de 16 anos, 5–6 meses no 1º semestre, inglês já avançado —
 Malta × High School Canadá × curso de inglês + francês em Montreal (caso real
 anonimizado — Granola, 03/12/2026):**
@@ -3392,6 +3465,11 @@ Estado atual (a refinar com feedback das simulações):
   acomodação a ~8 min a pé da IELS (Sliema). Confirmar o nome oficial no
   tarifário antes de a Cibele usar. O tempo de ônibus do Campus Hub também
   variou (~25 min × ~30–40 min) — confirmar.
+  **Atualização (Granola 09/12/2026):** nova reunião grafou "DayZim" (terceira
+  grafia) e chamou a escola de "IELTS (Yellows)" — provável erro de
+  transcrição de **IELS**. Segue pendente confirmar no tarifário o nome da
+  acomodação e se a garantia de aula pela manhã vale no pacote "Classic
+  English" em setembro.
 
 - [ ] ⚠️ **Austrália / Greystone College — 4 pontos a confirmar (Granola
   26/11/2026):** (1) o Diploma de Business foi descrito com **aulas online ao
@@ -3574,6 +3652,17 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-09** — **Granola (2 reuniões; 1 de atendimento, anonimizada).** Seção 2 ›
+  Cursos de Idioma — Malta ganhou o bloco **Malta para adulta profissional, 4–5 semanas
+  — setembro × outubro**: data decidida pelo objetivo (temporada de praia/eventos
+  termina em setembro; outubro já é fim de temporada), garantia de aula pela manhã como
+  critério de escola, comparação com acomodação de concorrente (prédio só de
+  brasileiros/beliche), fechar a duração completa sai mais barato que estender,
+  composição do orçamento total item a item (referência interna), sem voo direto +
+  stopover na volta, 30% de entrada e reunião com a escola antes da matrícula.
+  Pendência da grafia da acomodação da IELS atualizada. A outra reunião foi
+  administrativa interna (contábil/trabalhista) — fora do escopo, nada registrado. Sem
+  alteração no prompt.
 - **2026-12-08** — **Granola (1 reunião de atendimento, anonimizada).**
   `produto-trabalhar-e-estudar.md` › Austrália ganhou o bloco **Austrália × Nova Zelândia —
   adulto do interior, inglês intermediário, estudar e trabalhar sem plano de imigrar**:
