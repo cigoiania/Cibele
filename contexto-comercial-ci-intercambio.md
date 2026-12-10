@@ -3205,6 +3205,59 @@ acolhe e encaminha ao consultor._
   de interesse** e o consultor fecha trens, voos e atrações. ⚠️ Montagem e valores são
   do consultor/turismo — a Cibele só menciona que a CI ajuda a planejar.
 
+**Reunião de pré-embarque — adolescente em programa de grupo na Nova Zelândia (casa de
+família, ~6 meses), com emissão de passagem e seguro na mesma reunião:**
+
+_Fonte: reunião de pré-embarque (Granola, 10/12/2026), anonimizada. Continuação do caso
+da emissão de passagem de 24/11 (acima) — não repete o trade-off da conexão curta nem o
+processo de emissão. A Cibele não conduz pós-venda — acolhe e encaminha ao consultor._
+
+- **Logística do grupo na conexão:** quando parte do grupo vai num voo alternativo
+  (mais barato, saindo de Goiânia com pernoite em hotel do aeroporto de SP), o consultor
+  mostra **quantos intercambistas viajam juntos** nesse voo e que a **CI tem um
+  representante aguardando na conexão** (ex.: Santiago) — é o que dá segurança à família
+  para aceitar o risco da conexão curta. O **trecho doméstico no destino** (ex.:
+  Auckland → cidade da escola) só é comprado depois de confirmar com o fornecedor o voo
+  e o **número total de intercambistas** do grupo.
+- **Volta em aberto quando há plano de continuar:** se a família cogita seguir para
+  outro programa depois (ex.: **High School nos EUA** após ~6 meses de inglês na NZ), a
+  **passagem de volta não é comprada** ainda — o retorno pode sair direto para o novo
+  destino. A lógica apresentada: chegar ao High School com o **inglês mais desenvolvido**
+  facilita a integração no ensino regular. É gancho de **cross-selling**; opções de
+  escola e regras ficam para reunião própria (⚠️ consultor — ver High School nos EUA).
+- **Marcação de assento como cuidado com o aluno:** o consultor escolhe os assentos
+  junto com a família — fileiras com **espaço extra gratuito** no trecho doméstico,
+  **janela** no trecho com vista (ex.: Cordilheira dos Andes) e, no trecho longo,
+  assento com mais espaço para as pernas. **Saída de emergência** exige que o passageiro
+  **confirme verbalmente** que pode ajudar em emergência (protocolo da companhia) —
+  ⚠️ regra de idade mínima varia por companhia (ver Pendências).
+- **Perfil da família anfitriã recebido → apresentação imediata:** assim que o perfil
+  chega (composição da casa, quarto próprio, distância da escola, ônibus, animais), o
+  consultor repassa à família e orienta o **aluno a mandar uma mensagem de apresentação**
+  no WhatsApp da família anfitriã, **sugerindo uma videochamada** e perguntando sobre os
+  outros moradores, a escola e os animais. O **perfil completo** é enviado pelo consultor
+  no grupo. ⚠️ Dados da família anfitriã nunca são repassados pela Cibele.
+- **Seguro viagem — escolha da cobertura:** quando a diferença de preço entre a
+  cobertura menor e a maior é pequena (ex.: **US$ 100 mil × US$ 250 mil**, diferença na
+  casa de ~15%), a recomendação é **a maior**. Argumentos usados (reforçam a regra de
+  seguro da Seção 2): **credenciamento direto** no hospital (sem pagamento antecipado),
+  **atendimento 24h em português por WhatsApp**, **telemedicina em português** para
+  encaminhamento (tira a barreira do idioma), cobertura **por evento** e **acionável por
+  terceiros** (inclusive pela CI). Deixar claro o que **não cobre**: **condições
+  pré-existentes** e **receitas de uso rotineiro**. A vigência da apólice cobre todo o
+  período do programa. ⚠️ Valores e coberturas = consultor.
+- **Documentos do menor:** **autorização de viagem de menor** — formulário enviado pela
+  CI, **impresso, assinado e com firma reconhecida em cartório**, em **duas vias**;
+  se um dos pais vai viajar antes do embarque, **providenciar antes da viagem dele**.
+- **Certificado Internacional de Vacinação (febre amarela):** solicitado pelo **gov.br**
+  (link enviado no grupo); precisa do **lote da vacina, foto do comprovante e data**;
+  emissão em **~4–7 dias**; baixar o **PDF com QR code e imprimir**. Foi apresentado como
+  **não obrigatório para a NZ, mas recomendado** para viagens na região (⚠️ confirmar —
+  ver Pendências).
+- **Kit de embarque:** entregue numa **reunião de pré-embarque presencial** (mochila,
+  camiseta, estojo, caneta, adaptador de tomada, tags de mala), na qual o consultor
+  revisa todo o histórico da viagem.
+
 ## 11. Ferramentas / Sistemas Internos
 
 ### Leitura da ficha do lead no CRM
@@ -3337,6 +3390,13 @@ Estado atual (a refinar com feedback das simulações):
 ---
 
 ## ❓ Pendências e Dúvidas
+
+- [ ] ⚠️ **Pré-embarque de adolescente para a Nova Zelândia (reunião de 10/12/2026; ver
+  Seção 10 › adolescente em programa de grupo na NZ):** (a) **Certificado Internacional
+  de febre amarela** foi descrito como não obrigatório para a NZ, mas recomendado —
+  confirmar se vira orientação padrão (e para quais destinos/conexões é exigido).
+  (b) **Assento na saída de emergência para menor de idade** — as companhias costumam
+  ter idade mínima; confirmar a regra antes de repetir a recomendação para menores.
 
 - [ ] ⚠️ **Austrália × Nova Zelândia (reunião de 08/12/2026; ver
   `produto-trabalhar-e-estudar.md` › Austrália × Nova Zelândia — adulto do interior):**
@@ -3652,6 +3712,16 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-10** — **Granola (1 reunião de pré-embarque, anonimizada).** Seção 10 ›
+  Pós-venda ganhou o bloco **adolescente em programa de grupo na Nova Zelândia**:
+  representante da CI na conexão e grupo viajando junto como segurança da família,
+  trecho doméstico só após confirmar o grupo com o fornecedor, volta em aberto quando há
+  plano de High School nos EUA depois (cross-selling), marcação de assento como cuidado,
+  mensagem de apresentação à família anfitriã + videochamada, seguro com cobertura maior
+  quando a diferença é pequena (telemedicina em português; não cobre pré-existentes nem
+  receitas rotineiras), autorização de menor com firma reconhecida em 2 vias,
+  certificado internacional de febre amarela pelo gov.br e kit de embarque. Nova
+  pendência com 2 itens. Sem alteração no prompt.
 - **2026-12-09** — **Granola (2 reuniões; 1 de atendimento, anonimizada).** Seção 2 ›
   Cursos de Idioma — Malta ganhou o bloco **Malta para adulta profissional, 4–5 semanas
   — setembro × outubro**: data decidida pelo objetivo (temporada de praia/eventos
