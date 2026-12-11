@@ -161,6 +161,45 @@ permanente**. Como o consultor conduziu:
 passo é o **simulado gratuito de inglês** + conversa com o consultor. **Nunca** avaliar
 elegibilidade, prazo de visto, comprovação ou rota de trabalho com sponsor.
 
+**Canadá — família com filhos: escolha do college depois do teste de inglês (caso real
+anonimizado, Granola 11/12/2026 — mesmo perfil do bloco acima, etapa seguinte) · ⚠️ tudo
+consultor:** casal com filhos, que já conhece o Canadá, em **projeto migratório**. Como o
+consultor conduziu:
+- **Resultado do teste de inglês define o primeiro passo:** com dificuldade em
+  **writing e speaking**, o inglês precisa de **upgrade antes da aplicação** → **Pathway
+  online** com **carta condicional do college**, que já permite **iniciar o processo de
+  visto**. Horários citados no caso (⚠️ referência, confirmar com a escola): manhã
+  **9h30–12h (regular)** ou **até 13h (intensivo, seg–qui)**; ou turno da **noite
+  (21h–meia-noite)**, útil para quem trabalha.
+- **Preocupação central da família = escola dos filhos:** **visto de curso de idioma não
+  dá aos filhos o direito de estudar na escola** — por isso a rota é **college/pós**
+  (ver REGRA CRÍTICA — Canadá acima).
+- **Filtro de instituição em duas camadas:** o portfólio de colleges da CI (ex.: Niagara,
+  Douglas, Humber, SAIT, George Brown, Canadore, University Canada West, Ontario Tech) foi
+  apresentado, mas a lista precisa ser filtrada por **(1) curso elegível a PGWP** e
+  **(2) instituição que aceite dependente/partner** — os filhos estudam em todas as
+  opções, **mas nem todas permitem o(a) parceiro(a)** com permissão de trabalho. Primeiro
+  a família escolhe **localização e perfil da instituição**; o curso vem depois.
+- **Dois caminhos de aplicação:** **aplicação direta pelo portfólio da CI** (custo menor,
+  suporte direto) × **mentoria com parceiro especializado** (leque maior de instituições,
+  inclusive **cidades menores com custo de vida menor**). Interesse em **cidades do
+  interior** também por **programas regionais/rurais de imigração** do Canadá (⚠️ regras
+  e elegibilidade = time de vistos).
+- **Áreas de curso citadas:** Early Childhood Education (apontada como área com carência
+  de profissionais), Business, Supply Chain e Tecnologia.
+- **Entrar como turista e trocar o status lá dentro:** possível, mas **mais caro e
+  burocrático** — **não recomendado em projeto migratório**, porque qualquer
+  irregularidade pode pesar no futuro.
+- **Condução:** lista de instituições enviada pelo WhatsApp para a família revisar →
+  depois da escolha, **reunião com o representante do college** escolhido → matrícula no
+  Pathway e início da carta condicional.
+
+**O que a Cibele pode falar:** que o primeiro passo costuma ser o **teste de inglês** e,
+se necessário, o **Pathway online** antes da aplicação; que **nem todo college aceita o
+cônjuge como dependente** e que o consultor filtra isso junto com a elegibilidade ao
+PGWP. **Nunca** afirmar quais colleges aceitam dependente, elegibilidade a programas
+rurais ou estratégia de troca de status.
+
 > 🇺🇸 **REGRA CRÍTICA — EUA:** o "Trabalhar e Estudar" nos EUA é um **perfil
 > específico** — ligado a **ensino superior (Community College / faculdade)** com
 > trabalho **On-Campus** (curso de inglês sozinho NÃO dá direito a trabalhar). **A
@@ -3258,6 +3297,67 @@ processo de emissão. A Cibele não conduz pós-venda — acolhe e encaminha ao 
   camiseta, estojo, caneta, adaptador de tomada, tags de mala), na qual o consultor
   revisa todo o histórico da viagem.
 
+**Reunião de pré-embarque — curso curto de inglês nos EUA sem visto de estudante (dois
+jovens viajando juntos, passagem comprada por fora):**
+
+_Fonte: reunião de pré-embarque (Granola, 11/12/2026), anonimizada. A Cibele não conduz
+pós-venda nem orienta entrevista de imigração — tudo aqui é ⚠️ consultor._
+
+- **O que falta antes de fechar a documentação:** o aluno envia à agência o **visto**
+  (cópia) e o **resultado do placement test** — é o teste que define **turno da aula
+  (manhã ou tarde)**. A **confirmação da acomodação** pode chegar só perto da viagem
+  (no caso, entre o Natal e o Ano Novo); pode ser impressa em casa ou retirada na agência.
+- **Primeiro dia de aula:** levar **passaporte físico** e **comprovante do seguro**; depois
+  do primeiro dia, dá para circular com **documento de identidade + cópia do passaporte**.
+- **Orientação para a imigração americana (consultor):** em curso **de carga horária
+  baixa** (no caso, 17 h/semana), que não exige visto de estudante, o aluno entra com o
+  **visto de turista** e apresenta a viagem como **turismo + intercâmbio curto**, com a
+  pasta: **passagens de ida e volta**, **carta da escola**, **confirmação da acomodação**
+  e **reserva de hotel** das primeiras noites. ⚠️ A orientação de vocabulário diante do
+  oficial de imigração é **exclusiva do consultor** — a Cibele não orienta o que dizer na
+  imigração (ver Pendências sobre o limite de horas).
+- **Caução em hotel:** hotéis bloqueiam um **depósito caução no cartão de crédito** (no
+  caso, ordem de US$ 70 a US$ 200 conforme hotel/noites) e **exigem o cartão físico** —
+  **cartão virtual não é aceito**. Voucher dizendo que as taxas estão "included" não
+  elimina a **resort fee**: confirmar por e-mail com o hotel.
+- **Seguro do cartão de um dos pais não cobre filhos que viajam sem ele:** para valer, o
+  titular precisaria estar **na mesma reserva (localizador)** ou os filhos teriam de ter
+  **cartão adicional/dependente com aviso de viagem**. Mesmo quando vale, o seguro do
+  cartão exige **pagamento antecipado** da despesa médica (uma cirurgia de emergência nos
+  EUA pode chegar à casa das **centenas de milhares de reais**) e o reembolso é demorado e
+  sujeito a falha documental — reforça a regra de seguro da Seção 2.
+- **Seguro contratado com corretor da família (fora da CI):** é aceito, desde que seja
+  **por credenciamento** (sem pagamento antecipado); a **apólice deve ser enviada à
+  agência para validação** antes do embarque. Diferenciais do seguro da CI usados na
+  conversa: **telemedicina em português** e **assistência 24h por WhatsApp**.
+
+**Reunião de pré-embarque — fins de semana durante curso em Londres + viagem da família
+antes do curso (continuação do caso de 04/12 acima):**
+
+_Fonte: reunião de acompanhamento (Granola, 10/12/2026), anonimizada. Não repete o que já
+está no bloco de Londres acima._
+
+- **Roteiro de fins de semana — alternativa dentro do Reino Unido:** **York + Liverpool**
+  no lugar de Manchester (perfil do aluno não era futebol): trem rápido de Londres a York
+  (~1h45) → York a Liverpool (~1h, trem regional) → volta a Londres. Fora do Reino Unido
+  seguem **Bruxelas** e **Amsterdã** (avaliar **voo low cost × trem**; dá para ir de trem
+  e voltar de avião). No **inverno os trens britânicos não lotam** — pode comprar no
+  local. O consultor monta **planilha com itinerários, hospedagem (hostels) e emissões**.
+- **Viagem da família antes do curso (turismo):** a CI pode revisar o roteiro já montado
+  pela família e indicar **plataformas de passeios com suporte em português** (ex.:
+  Civitatis, GetYourGuide); referência de alimentação usada no caso: **~€30 por pessoa
+  por refeição** (com bebida). ⚠️ Montagem e valores = consultor/turismo.
+- **Seguro — cartão × seguro próprio (reforço):** o seguro do cartão exige **limite alto e
+  pagamento antecipado**, com reembolso que pode levar **meses** (casos de 6 a 8 meses
+  citados). A recomendação foi seguro próprio cobrindo **a viagem inteira** (não só o
+  período do curso), apresentado em **duas faixas de cobertura** para a família escolher,
+  com **parcelamento no cartão**. ⚠️ Valores = consultor.
+- **Dinheiro em espécie:** sacar **na moeda local** em caixa eletrônico usando **conta
+  global/cartão internacional** (ex.: Wise, com taxa percentual por saque; ou cartão de
+  banco digital com tarifa fixa por saque + tarifa do caixa); existem **apps que mostram
+  caixas sem tarifa** na Europa. ⚠️ Tarifas mudam — a Cibele só menciona que o consultor
+  orienta sobre dinheiro em espécie.
+
 ## 11. Ferramentas / Sistemas Internos
 
 ### Leitura da ficha do lead no CRM
@@ -3390,6 +3490,17 @@ Estado atual (a refinar com feedback das simulações):
 ---
 
 ## ❓ Pendências e Dúvidas
+
+- [ ] ⚠️ **Curso curto nos EUA sem visto de estudante (reunião de 11/12/2026; ver Seção
+  10 › curso curto de inglês nos EUA):** confirmar com o time (a) o **limite de horas
+  semanais** de curso permitido com visto de turista (o caso citou 17 h/semana; a Seção 2
+  só fala em estudo de até ~3 meses com visto de turista) e (b) se existe **orientação
+  padrão da CI** para a fala na imigração — hoje registrada como exclusiva do consultor.
+- [ ] ⚠️ **Pathway online para o Canadá — horários (reunião de 11/12/2026; ver Seção 2 ›
+  Trabalhar e Estudar › Canadá):** o caso citou manhã 9h30–12h (regular) ou até 13h
+  (intensivo, **seg–qui**) e noite 21h–meia-noite; os registros anteriores falam em
+  ILSC 3–4 h/dia **seg–sex** (30/11) e Positive Language/Kaplan seg–sex (23/11).
+  Confirmar qual escola é a padrão do Pathway e a grade vigente.
 
 - [ ] ⚠️ **Pré-embarque de adolescente para a Nova Zelândia (reunião de 10/12/2026; ver
   Seção 10 › adolescente em programa de grupo na NZ):** (a) **Certificado Internacional
@@ -3712,6 +3823,20 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-11** — **Granola (4 reuniões, anonimizadas; 1 de turismo só registrada).**
+  (1) Seção 2 › Trabalhar e Estudar › Canadá ganhou o bloco **família com filhos:
+  escolha do college depois do teste de inglês** — Pathway online com carta condicional,
+  filtro do portfólio por PGWP + aceitação de dependente/partner, aplicação direta ×
+  mentoria com parceiro, cidades do interior, troca de status como turista não
+  recomendada. (2) Seção 10 ganhou o bloco **curso curto nos EUA sem visto de
+  estudante** (placement test define turno, documentos do 1º dia, pasta para a
+  imigração, caução de hotel só com cartão físico, seguro do cartão de um dos pais não
+  cobre filhos sem ele, seguro de corretor externo aceito se for credenciamento e
+  validado pela agência). (3) Seção 10 ganhou a **continuação do caso de Londres**
+  (York + Liverpool, trem × low cost, revisão do roteiro de turismo da família, seguro
+  da viagem inteira em 2 faixas, saque em moeda local com conta global). (4) Lua de mel
+  na Itália = turismo, sem conteúdo para a Cibele. 2 pendências novas. Sem alteração no
+  prompt.
 - **2026-12-10** — **Granola (1 reunião de pré-embarque, anonimizada).** Seção 10 ›
   Pós-venda ganhou o bloco **adolescente em programa de grupo na Nova Zelândia**:
   representante da CI na conexão e grupo viajando junto como segurança da família,
