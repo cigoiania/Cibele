@@ -200,6 +200,47 @@ cônjuge como dependente** e que o consultor filtra isso junto com a elegibilida
 PGWP. **Nunca** afirmar quais colleges aceitam dependente, elegibilidade a programas
 rurais ou estratégia de troca de status.
 
+**Família com filhos — consultoria de imigração antes da matrícula e escolha do mestrado
+(aprendizado de reunião, anonimizado, Granola 16/12/2026 — continuação do mesmo perfil
+acima) · ⚠️ tudo consultor:**
+- **Mudança de processo relatada no caso:** o consultor informou que a **aplicação para
+  universidades/colleges no Canadá passou a ser feita por um novo núcleo**, dividido em
+  **universidades parceiras** e **mentoria**, com portfólio de parceiros **ainda
+  incompleto** (⚠️ diverge do "aplicação direta pelo portfólio da CI" registrado acima —
+  ver Pendências; a Cibele **não comenta** quem opera a aplicação).
+- **Consultoria de imigração ANTES de qualquer matrícula:** em projeto migratório, a
+  recomendação foi contratar uma **consultoria de imigração paga** (valor citado no caso
+  em dólar canadense — ⚠️ referência interna, não repassar) com o **mesmo time que
+  acompanha o visto e a aplicação**. Escopo: **plano de imigração completo** (não só a
+  escolha da universidade) — caminhos pós-estudo, permissão de trabalho pós-graduação e
+  opções de residência permanente. **Argumento que funcionou:** apresentar como
+  **investimento que evita uma matrícula errada**, não como custo extra. Agenda do time
+  costuma lotar no fim do ano → o pagamento é lançado logo para garantir o encaixe.
+- **Pathway × preparatório IELTS:** no caso, os dois tinham **carga horária e preço
+  equivalentes** e podiam ser **trocados a cada 4 semanas**. Vantagem do **Pathway**:
+  **dispensa teste de proficiência** (Duolingo/IELTS/TOEFL) nas **universidades parceiras**
+  e dá acesso ao time da escola para a aplicação. O **IELTS continua relevante depois**,
+  para **pontuação em programas de residência permanente**. Antes de matricular, o
+  **nível de inglês é confirmado** (o nível real pode ser diferente do estimado).
+- **Estratégia de calendário:** **estudar o Pathway online no 1º semestre** (do Brasil,
+  em turno que combine com a rotina — no caso, o da tarde, no horário escolar dos filhos)
+  e **embarcar a partir do meio do ano**, contando ~**2 meses de visto**. A **idade dos
+  filhos** pode influenciar a data (⚠️ regra de idade citada no caso → Pendências).
+  Orçamentos do online em **mais de uma duração** (ex.: 16, 20 e 24 semanas) para a
+  família comparar; matrícula antes do **recesso de fim de ano** para não perder a data.
+- **Critério de escolha da pós/mestrado com filhos pequenos:** além de PGWP, olhar se o
+  programa **dá permissão de trabalho ao cônjuge** (no caso, um mestrado de 1 ano tinha
+  PGWP mas **sem** work permit para o cônjuge — descartado como 1ª opção), **duração**
+  (programa de 2 anos → PGWP mais longo), **formato híbrido** (parte online facilita a
+  rotina com filhos) e se a **área desejada existe nas parceiras** (áreas de nicho, como
+  agronegócio, podem exigir a **mentoria**). Valores de anuidade = ⚠️ consultor.
+
+**O que a Cibele pode falar:** que, em projeto de **imigração**, o consultor costuma
+recomendar uma **consultoria de imigração antes de escolher a instituição**; que o
+**Pathway** pode **dispensar o teste de proficiência** nas instituições parceiras; que
+**nem todo programa dá permissão de trabalho ao cônjuge**. **Nunca** cravar valores,
+prazos de visto, elegibilidade a PGWP/residência permanente ou regras de idade dos filhos.
+
 > 🇺🇸 **REGRA CRÍTICA — EUA:** o "Trabalhar e Estudar" nos EUA é um **perfil
 > específico** — ligado a **ensino superior (Community College / faculdade)** com
 > trabalho **On-Campus** (curso de inglês sozinho NÃO dá direito a trabalhar). **A
@@ -967,6 +1008,49 @@ _Fonte: reunião de fechamento (Granola, 07/10/2026), anonimizada._
 - **Etapas após o fechamento:** contrato digital por e-mail → pagamento
   liberado após assinatura → envio do passaporte (necessário para a
   matrícula) → seguro viagem e visto digital tratados pela CI depois.
+
+### Inglaterra para preparatório Cambridge · adulto jovem, 3 semanas em julho (⚠️ consultor)
+
+_Fonte: aprendizado de reunião (Granola, 16/12/2026), anonimizado._
+
+Perfil: universitária, **primeira viagem internacional**, sem visto americano/canadense,
+quer **certificado Cambridge** para o currículo; 3 semanas em julho (alternativa:
+dezembro/janeiro); orçamento apertado. Como o consultor conduziu:
+- **Destino pelo objetivo:** objetivo = exame Cambridge → **Inglaterra** (sotaque britânico
+  alinhado à prova). Para quem nunca viajou, a Inglaterra também dispensa visto
+  americano/canadense (ver regra de ETA na base).
+- **Julho × brasileiros:** em julho, **Cambridge, Oxford e Brighton** recebem muitos
+  **grupos de adolescentes** (só a CI leva grupos grandes de menores para lá). Para quem
+  quer **foco acadêmico e menos brasileiros**, foram sugeridas cidades menores:
+  - **Eastbourne** — pequena, poucos grupos, ~1h20 de trem até Londres; a maior
+    recomendação para foco (escola tradicional, turmas menores, ambiente "mais britânico").
+  - **Canterbury** — boa oferta de preparatório **C1/B2 (CAE/FCE)** e residência
+    estudantil viável.
+  - **Bournemouth** — menos grupos que Cambridge/Oxford, mas ~1h45 de trem até Londres.
+  - **Londres não recomendada** para esse perfil (cosmopolita, acomodação cara,
+    deslocamento longo) — mas pode entrar no orçamento **só para comparação**.
+- **Preparatório Cambridge:** nem toda escola/cidade tem turma em todas as semanas —
+  **disponibilidade por data é confirmada com a escola** (às vezes o curso não aparece no
+  sistema e o consultor aciona o time interno). Intensivo × super intensivo: no caso a
+  diferença foi pequena e o **super intensivo** foi o recomendado (reforça a subseção de
+  Cambridge acima).
+- **Curso de inglês para área específica** (ex.: inglês para medicina) existe em algumas
+  escolas, mas pode exigir **duração mínima maior** (no caso, 8 semanas) — inviável para
+  quem tem 3 semanas; o consultor checa antes de oferecer.
+- **Promoção ativa** em escola pode mudar o custo-benefício — orçamentos salvos no mesmo
+  link compartilhado com o lead.
+- **Acomodação:** casa de família (mais prática do idioma, preferência do lead) ×
+  **residência estudantil mais barata** → orçar as duas para comparar.
+- **Teto de investimento declarado pelo lead** guia a seleção (melhor custo-benefício
+  dentro do teto) — valores = ⚠️ consultor.
+- **Decisor:** universitária que depende do pai → **agendar nova reunião com o pai**
+  presente (enviar **link de agendamento**) para apresentar as opções e passar segurança.
+
+**O que a Cibele pode falar:** que para **exame Cambridge** a Inglaterra costuma ser o
+destino indicado; que **julho** tem muitos grupos de adolescentes nas cidades mais
+famosas e que existem **cidades menores com menos brasileiros**; perguntar o **objetivo**
+(certificado? conversação?) e **quem decide/paga**. Disponibilidade de turma, preço,
+promoção e escola = consultor.
 
 ### Acomodações (tipos)
 
@@ -3461,6 +3545,32 @@ reconfirmar, não perguntar), Estratégia de Condução/Rapport e a Diretriz da
 Etapa 1. Manter esse arquivo em sincronia com as Seções 6 e 11 a cada
 treinamento.
 
+### Estrutura do CRM em desenho: Contato → Lead → Negócio (⚠️ em definição pelo time)
+
+_Fonte: reunião interna de desenho do CRM (Granola, 16/12/2026), anonimizada. **Ainda
+não é regra em vigor** — registrado para o time revisar; nenhuma mudança no prompt._
+
+- **Contato** = quem conversa pelo WhatsApp (só nome e telefone obrigatórios).
+  **Lead** = o interesse de **quem vai viajar** (pode ter mais de um contato vinculado;
+  interesses múltiplos de produto/destino/objetivo, sem data). **Negócio** = uma
+  **viagem específica** com data e orçamento (um lead pode ter vários negócios, ex.:
+  janeiro e julho).
+- **Quem pesquisa para outra pessoa** (pai/mãe, cônjuge): cria-se um contato para quem
+  vai viajar, o **lead fica no nome do viajante** e os dois contatos são vinculados.
+- **Funil do pré-atendimento (SDR):** Contato → **Definição de perfil** → **Elaboração de
+  proposta**. Papel do SDR: (1) identificar se o contato é **o comprador/decisor** ou um
+  terceiro; (2) dar **referência mínima de investimento** para validar se o lead cabe no
+  orçamento; (3) **objetivo principal: marcar reunião** (presencial ou online).
+- **Passagem para o consultor:** (a) lead qualificado **com reunião agendada**; ou (b) lead
+  qualificado que **passou todos os dados para orçamento** (negócio criado). Se o lead
+  qualificado **recusar reunião mas quiser orçamento**, o negócio é aberto e o consultor
+  fecha pelo WhatsApp. Lead não qualificado **fica no pré-atendimento** (cadência de
+  tentativas ainda a definir).
+
+⚠️ **Para o time revisar:** esse fluxo coincide com o papel da Cibele (Seção 4 — triagem,
+ancoragem e agendamento). A rota "recusou reunião, mas quer orçamento → passa ao
+consultor" ainda **não está no prompt** — só incorporar após aprovação do time.
+
 ## 12. Tom de Voz e Personalidade da "Cibele"
 
 Estado atual (a refinar com feedback das simulações):
@@ -3491,6 +3601,19 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Canadá — quem opera a aplicação para universidades (reunião de 16/12/2026; ver
+  Seção 2 › Trabalhar e Estudar › Canadá):** o consultor relatou que a aplicação passou a
+  um **novo núcleo** (universidades parceiras + mentoria), com portfólio incompleto,
+  enquanto o bloco de 11/12 fala em **aplicação direta pelo portfólio da CI**. Confirmar o
+  fluxo vigente e se a **consultoria de imigração paga** é um produto padrão (valor e
+  quem vende).
+- [ ] ⚠️ **Canadá — idade dos filhos e visto (reunião de 16/12/2026):** o caso tratou o
+  aniversário de 4 anos do filho caçula como o que "abre" o visto de estudante para ele.
+  Confirmar com o time de vistos qual é a regra (visto de estudante × visitante para
+  criança pequena acompanhando os pais) antes de qualquer uso.
+- [ ] **Grafia de instituição canadense (reunião de 16/12/2026):** o resumo citou "UFN"
+  (campus híbrido perto de Toronto) — confirmar o nome correto antes de incluir em lista.
+
 - [ ] ⚠️ **Curso curto nos EUA sem visto de estudante (reunião de 11/12/2026; ver Seção
   10 › curso curto de inglês nos EUA):** confirmar com o time (a) o **limite de horas
   semanais** de curso permitido com visto de turista (o caso citou 17 h/semana; a Seção 2
@@ -3500,7 +3623,10 @@ Estado atual (a refinar com feedback das simulações):
   Trabalhar e Estudar › Canadá):** o caso citou manhã 9h30–12h (regular) ou até 13h
   (intensivo, **seg–qui**) e noite 21h–meia-noite; os registros anteriores falam em
   ILSC 3–4 h/dia **seg–sex** (30/11) e Positive Language/Kaplan seg–sex (23/11).
-  Confirmar qual escola é a padrão do Pathway e a grade vigente.
+  Confirmar qual escola é a padrão do Pathway e a grade vigente. **Atualização
+  (16/12/2026):** novo caso citou ILSC com 3 h/dia em 3 turnos (9h30–12h30, 14h–17h,
+  21h–meia-noite), Pathway e preparatório IELTS com **mesma carga e preço**, trocáveis a
+  cada 4 semanas — confirmar se vale como regra.
 
 - [ ] ⚠️ **Pré-embarque de adolescente para a Nova Zelândia (reunião de 10/12/2026; ver
   Seção 10 › adolescente em programa de grupo na NZ):** (a) **Certificado Internacional
@@ -3823,6 +3949,17 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-16** — **Granola (3 reuniões, anonimizadas).** (1) Seção 2 › Trabalhar e
+  Estudar › Canadá ganhou o bloco **família com filhos — consultoria de imigração antes
+  da matrícula e escolha do mestrado** (novo núcleo de aplicação relatado, consultoria
+  paga como "investimento", Pathway × IELTS, estudar online no 1º semestre e embarcar no
+  meio do ano, critérios de pós com filhos pequenos). (2) Seção 2 › Cursos de Idioma
+  ganhou **Inglaterra para preparatório Cambridge** (destino pelo objetivo, julho × grupos
+  de adolescentes, cidades menores com menos brasileiros, disponibilidade do preparatório
+  por data, curso de área específica com duração mínima, reunião com o decisor). (3)
+  Seção 11 ganhou **Estrutura do CRM em desenho (Contato → Lead → Negócio) e funil SDR**,
+  marcada como em definição. 3 pendências novas e 1 enriquecida. Sem alteração no prompt —
+  ⚠️ o time pode avaliar se a rota "recusou reunião, mas quer orçamento" entra no prompt.
 - **2026-12-11** — **Granola (4 reuniões, anonimizadas; 1 de turismo só registrada).**
   (1) Seção 2 › Trabalhar e Estudar › Canadá ganhou o bloco **família com filhos:
   escolha do college depois do teste de inglês** — Pathway online com carta condicional,
