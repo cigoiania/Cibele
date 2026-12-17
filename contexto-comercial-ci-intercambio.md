@@ -853,6 +853,81 @@ experiências — setembro × outubro (caso real anonimizado — Granola,
   garantia de turno por pacote, valores, passagem, câmbio e condições de
   pagamento.
 
+**Malta — reunião de matrícula com a representante da escola (IELS, Sliema),
+setembro, adulta (caso real anonimizado — Granola, 17/12/2026):**
+- **Formato que funcionou (modo de conduzir — a Cibele pode usar):** antes de
+  fechar, o consultor marcou uma **reunião online de 30 min com a
+  representante da escola e a lead** só para **tirar dúvidas práticas** (quarto,
+  cozinha, refeições, transporte, rotina, passeios) e já **avançar com a
+  matrícula** no final. Dúvida de "vida real" respondida por quem está no
+  destino derruba a insegurança da compra. A Cibele pode dizer que, quando
+  faz sentido, **o consultor organiza uma conversa com a escola** antes da
+  matrícula.
+- **Acomodação a ~5 min a pé da escola (⚠️ consultor; nome a confirmar — ver
+  Pendências › grafia da acomodação da IELS):** quarto **duplo dividido com
+  outra pessoa do mesmo sexo**; **frigobar no quarto** (pequeno, mesmo tamanho
+  em qualquer quarto — garrafas grandes não cabem); **cozinha comunitária com
+  armário individual com chave e utensílios** (armário para utensílios e
+  secos; frigobar só para refrigerados); **limpeza diária**, troca de toalha e
+  roupa de cama **2x por semana**; 1–2 quarteirões da praia e perto do ferry
+  para Valletta.
+  - **Refeições opcionais:** café da manhã e jantar podem entrar **no pacote**
+    (por semana) ou ser **pagos no local por dia** (acerto no check-out); o
+    jantar tem **um prato único por dia**, servido em hotel próximo. Valores
+    são do tarifário — **⚠️ consultor**.
+- **Escola e rotina (a Cibele pode falar em termos gerais; nomes e números ⚠️
+  consultor):** teste de nível e **entrevista online antes do embarque**, de
+  casa; **certificado entregue no último dia** em pequena cerimônia; agenda
+  social semanal (festa de boas-vindas, karaokê, saídas a bares em St.
+  Julian's) e passeios por **receptivo local**, com calendário semanal;
+  academia próxima com desconto para alunos; **bate-volta à Sicília** de
+  ferry é possível, mas o dia é longo (sai de madrugada) — **vale mais passar
+  o fim de semana**. Em **setembro**, o perfil de idade é **variado (20 a 50
+  anos)**, clima ainda ótimo e **preço de baixa temporada** (reforça o bloco de
+  09/12 acima). ⚠️ Foi dito que a escola é a **única de Malta com
+  reconhecimento Cambridge na grade** — afirmação da própria escola, **não
+  repetir** sem confirmação (ver Pendências).
+- **Transporte e chegada (⚠️ consultor confirma o vigente):**
+  - Foi informado que **a partir de 2027 estudantes deixam de ter transporte
+    público gratuito** em Malta → prever passes no orçamento (há opções por
+    número de viagens e semanal ilimitado com ferry; passagem avulsa paga por
+    cartão/celular vale ~2 h em vários ônibus). O **cartão de transporte**
+    local pode ser pedido antes, com o endereço da escola, e retirado na
+    recepção no 1º dia. ⚠️ Mudança nova — ver Pendências.
+  - **Transfer do aeroporto:** o oficial via CI é a opção mais confortável;
+    existe **van compartilhada** bem mais barata (mais simples, porém
+    tranquila) — o consultor orienta a contratar. A Cibele pode citar que
+    **existem as duas opções**, sem valores.
+  - **Chip de celular** pode ser retirado na recepção da escola (sujeito a
+    disponibilidade).
+- **Condições comerciais (⚠️ consultor — não informar valores ao lead):**
+  - Pacote domingo a domingo, quarto duplo, **20 lições/semana (15 h)** com
+    **manhã garantida** — responde à dúvida de 09/12 de que o pacote dessa
+    escola garante manhã em setembro (⚠️ confirmar no tarifário).
+  - **Desconto de pacote promocional da escola com validade até o fim de
+    dezembro**; em janeiro o consultor estimou alta (fim do desconto + risco
+    cambial). Argumento de urgência legítimo **só com prazo real informado
+    pela escola** — a Cibele nunca inventa prazo de promoção.
+  - **Pagamento sugerido:** entrada pequena agora + segunda parcela em janeiro
+    + parcelas mensais a partir de fevereiro, **tudo quitado antes do
+    embarque** (coerente com a "data-base do orçamento = quitação"). O
+    consultor envia um **contrato simulado** para a lead revisar antes de
+    assinar. Seguro viagem à parte, **parcelável no cartão** (recomendado o com
+    telemedicina em português).
+  - **Cancelamento (regra citada pelo consultor):** cancelar **com reembolso**
+    gera **multa de 20% do programa + taxa de matrícula**; **sem multa da CI**
+    se o cliente **mantiver o valor como crédito** para uso futuro — o crédito
+    pode ir para **outro destino ou outra pessoa**. ⚠️ Ver Pendências (confirmar
+    como regra geral antes de a Cibele usar).
+  - Matrícula formalizada com **foto do passaporte** do aluno.
+- **O que a Cibele pode falar:** que o consultor pode marcar uma conversa com
+  a escola antes de fechar; que a escola faz o teste de nível online antes da
+  viagem; que há agenda social semanal; que dá para ir à Sicília (melhor no
+  fim de semana); que há transfer oficial e alternativas mais baratas; que o
+  pagamento pode ser dividido até a quitação antes do embarque. **⚠️
+  Consultor:** escola, acomodação, refeições, transporte, valores, promoções,
+  câmbio e regra de cancelamento.
+
 **Adolescente de 16 anos, 5–6 meses no 1º semestre, inglês já avançado —
 Malta × High School Canadá × curso de inglês + francês em Montreal (caso real
 anonimizado — Granola, 03/12/2026):**
@@ -1921,6 +1996,57 @@ School; graduação ainda é território novo — ver Pendências)._
 - ⚠️ Foi dito que o Pathway online permitiria **chegar ao Canadá já com permissão de
   trabalho** — **não confirmado** como regra; não repetir sem o consultor (ver
   Pendências).
+
+### Graduação nos EUA após o Ensino Médio — universidade direta × Community College (2+2) e mentoria de aplicação (⚠️ consultor)
+
+_Fonte: reunião com aluna do 3º ano do Ensino Médio + mentor de aplicação parceiro
+(Granola, 17/12/2026), anonimizada. **Graduação ainda é território novo na base** (ver
+Pendências › Caminho de universidade/college nos EUA): até o time confirmar o produto,
+a Cibele **só qualifica e encaminha** — tudo abaixo é referência para o consultor._
+
+**Modo de conduzir (o que funcionou na reunião):**
+- **Começar pelo objetivo de carreira, não pela escola:** curso desejado e plano
+  depois (no caso, bacharelado + Medical School), segunda opção de curso, estado de
+  preferência e **se a família pretende mudar junto** (pesa na escolha do estado).
+- **Mapear o perfil acadêmico** com perguntas simples: série atual, desde quando estuda
+  inglês, se já tem exame de proficiência, se já saiu do Brasil, em que matérias vai
+  melhor. Isso alimenta o "raio-x" da mentoria.
+- **Mostrar a linha do tempo cedo:** para começar em **setembro**, as candidaturas
+  saem até **janeiro do mesmo ano** → o ano anterior inteiro é de preparação (**8 a 12
+  meses** é o ideal). Quem está no 3º ano já está no tempo certo de começar.
+- **Pedir um teto de orçamento à família** para filtrar universidades, em vez de
+  apresentar só a faixa cheia.
+- **Apresentar dois caminhos em paralelo** e deixar a família comparar:
+  - **Universidade direta:** já começa no curso escolhido; processo mais burocrático
+    (testes e exigências maiores) e custo maior.
+  - **Community College (sistema 2+2):** 2 anos de base geral (ex.: General Science)
+    e **transferência dos créditos** para concluir o bacharelado em mais 2 anos; acesso
+    menos burocrático (muitas vezes sem SAT e com exigência de inglês menor), custo
+    anual menor; alguns colleges têm **convênio de transferência** com universidades.
+    Desvantagem: não começa direto no curso.
+- **Fechar a reunião com proposta por e-mail** (com os pais em cópia) e **nova reunião
+  com os pais** — o decisor financeiro precisa estar na conversa.
+
+**Processo citado (referência — ⚠️ consultor/mentor):** raio-x acadêmico e financeiro →
+seleção de universidades (planilha, com autonomia do aluno) → coleta e pré-análise de
+documentos → envio e gestão das candidaturas, **mínimo de 5 universidades** em paralelo.
+Documentos usuais: **TOEFL ou IELTS** (referência mínima B2), **histórico traduzido e
+juramentado**, **avaliação de GPA** por empresa credenciada, **SAT** quando exigido,
+**carta de recomendação** e **carta de intenção** (a CI envia modelos e revisa conforme o
+perfil de cada instituição). **Bolsa por mérito** é solicitada junto com cada
+candidatura. Foi apresentada ainda uma **opção de admissão direta** em universidades de um
+portfólio parceiro, com **taxa própria**, que soma mais opções à mentoria.
+
+**⚠️ Só consultor (não afirmar):** custo anual (foi citada uma faixa para área da saúde,
+com Community College mais barato), valores de bolsa, histórico de bolsas obtidas,
+chance de aceite, taxas da mentoria e da admissão direta, exigências de cada
+universidade, visto de estudante e efeito de "área de habilidade crítica" em incentivos.
+
+**O que a Cibele pode falar:** que a CI acompanha **aplicação para universidades nos
+EUA** com mentoria; que existem os caminhos **universidade direta** e **Community College
+com transferência (2+2)**; que o processo leva **cerca de um ano** antes do início das
+aulas; que **bolsas por mérito** podem ser solicitadas na candidatura (sem prometer); e
+que o próximo passo é uma **reunião com o consultor, com os pais**.
 
 ### High School na Nova Zelândia
 
@@ -3767,6 +3893,10 @@ Estado atual (a refinar com feedback das simulações):
   transcrição de **IELS**. Segue pendente confirmar no tarifário o nome da
   acomodação e se a garantia de aula pela manhã vale no pacote "Classic
   English" em setembro.
+  **Atualização (Granola 17/12/2026):** reunião com a representante da escola grafou
+  **"Days Inn"** (quarta grafia, a mais provável — bate com "Daisyinn"), ~5 min a pé, e
+  o pacote de setembro foi descrito com **manhã garantida**. Falta só conferir no
+  tarifário para encerrar.
 
 - [ ] ⚠️ **Austrália / Greystone College — 4 pontos a confirmar (Granola
   26/11/2026):** (1) o Diploma de Business foi descrito com **aulas online ao
@@ -3817,6 +3947,22 @@ Estado atual (a refinar com feedback das simulações):
   diferenciado (referência ~US$ 13 mil/ano de mensalidade, ~US$ 30 mil/ano
   com moradia). Assunto novo para a base — confirmar com o time se/como
   incorporar como produto.
+  **Atualização (Granola 17/12/2026):** reunião de graduação nos EUA com mentor
+  parceiro registrada na Seção 2 (**Graduação nos EUA após o Ensino Médio**). Confirmar
+  com o time: (a) se a Cibele pode apresentar graduação nos EUA como produto; (b) quem é
+  o parceiro de mentoria e se o número de bolsas obtidas citado na reunião é da CI ou do
+  parceiro (não usar até confirmar); (c) taxa e escopo da **admissão direta** em
+  universidades parceiras; (d) faixas de custo oficiais (universidade × Community
+  College) para a Cibele ancorar.
+- [ ] ⚠️ **Regra de cancelamento da CI (Granola 17/12/2026):** consultor citou
+  **multa de 20% do programa + taxa de matrícula** para cancelar com reembolso e **sem
+  multa** se o valor ficar como **crédito** (transferível para outro destino ou outra
+  pessoa). Confirmar se é regra geral da CI (todos os produtos/fornecedores) ou do caso,
+  antes de a Cibele usar como argumento de segurança na compra.
+- [ ] ⚠️ **Malta — transporte e escola (Granola 17/12/2026):** (a) confirmar o fim da
+  **gratuidade do transporte público para estudantes a partir de 2027** e os passes
+  vigentes; (b) a escola se apresentou como **a única de Malta com reconhecimento
+  Cambridge na grade** — afirmação comercial da própria escola; confirmar antes de usar.
 - [ ] **Material oficial do Trabalhar e Estudar nos EUA** (perfil específico:
   ensino superior / Community College + trabalho On-Campus): visto de estudante,
   regras/horas do On-Campus, CPT/OPT, escolas/cursos parceiros. Enquanto não vier,
@@ -3949,6 +4095,17 @@ tom da ancoragem; modelos de mensagem.
 
 ## 🗒️ Changelog
 
+- **2026-12-17** — **Granola (2 reuniões, anonimizadas).** (1) Seção 2 ganhou **Graduação
+  nos EUA após o Ensino Médio** (logo antes de High School na Nova Zelândia): condução
+  pelo objetivo de carreira, linha do tempo de ~1 ano (candidatura até janeiro para
+  setembro), teto de orçamento da família, universidade direta × Community College 2+2,
+  processo de mentoria, documentos e bolsa por mérito — tudo ⚠️ consultor; a Cibele só
+  qualifica e encaminha. (2) Seção 2 › Cursos de Idioma › Malta ganhou **reunião de
+  matrícula com a representante da escola** (dúvidas práticas de acomodação, refeições,
+  rotina, transporte a partir de 2027, transfer, pagamento escalonado até a quitação,
+  promoção com prazo real, regra de cancelamento × crédito). 2 pendências novas e 2
+  atualizadas (grafia "Days Inn"; graduação nos EUA). Sem alteração no prompt —
+  ⚠️ o time pode avaliar se a regra de cancelamento × crédito vira argumento da Cibele.
 - **2026-12-16** — **Granola (3 reuniões, anonimizadas).** (1) Seção 2 › Trabalhar e
   Estudar › Canadá ganhou o bloco **família com filhos — consultoria de imigração antes
   da matrícula e escolha do mestrado** (novo núcleo de aplicação relatado, consultoria
