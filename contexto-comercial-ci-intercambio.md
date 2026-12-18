@@ -241,6 +241,67 @@ recomendar uma **consultoria de imigração antes de escolher a instituição**;
 **nem todo programa dá permissão de trabalho ao cônjuge**. **Nunca** cravar valores,
 prazos de visto, elegibilidade a PGWP/residência permanente ou regras de idade dos filhos.
 
+**Família com filhos — reunião com a consultoria de imigração parceira (aprendizado de
+reunião, anonimizado, Granola 18/12/2026 — etapa seguinte do mesmo perfil acima) · ⚠️
+tudo consultor/parceiro de imigração:** o consultor da CI levou a família para a reunião
+com o **parceiro de imigração** (a consultoria paga recomendada em 16/12). Como foi
+conduzido:
+- **Plano B estruturado:** a família tinha um **processo migratório em andamento em
+  outro país**, de prazo longo e incerto. A decisão foi **não ficar esperando** e montar
+  o plano do Canadá em paralelo — se o outro processo não sair, a família já está
+  estabelecida. Bom argumento para quem "está aguardando outra coisa".
+- **Escolha da província pelo plano migratório, não só pelo clima:** a família preferia
+  a costa oeste, mas aceitava Ontário; o parceiro **desaconselhou as províncias do
+  Atlântico** para esse perfil (subemprego, custo subindo, salários menores — ⚠️ opinião
+  do parceiro, não repassar como regra). **Quebec** foi descartado por ter **processo
+  imigratório próprio**, fora do sistema federal.
+- **Caminhos de residência apresentados (⚠️ só o parceiro avalia):** (1) **francês +
+  sistema federal de seleção (stream francófono)** — apontado como o mais rápido para o
+  perfil; (2) **ocupação de alta remuneração + experiência canadense**; (3) **programa
+  provincial**, que **depende de a instituição de ensino estar na lista da província** —
+  por isso a lista provincial virou **critério de escolha da universidade**. Pontuações e
+  notas de corte citadas no caso = ⚠️ internas, mudam a cada rodada.
+- **Escolha da instituição (cônjuge que vai estudar):** comparação entre uma
+  universidade **mais tranquila, com formato híbrido e várias entradas no ano** (fora da
+  lista provincial) × uma **mais exigente, com entrada só em setembro e na lista
+  provincial**, com área de interesse que já teve chamadas provinciais específicas. A
+  decisão ficou atrelada à **evolução do inglês**. Reserva de vaga com **depósito
+  inicial** e o restante do semestre **só após a aprovação do visto** (valores = ⚠️
+  consultor).
+- **Pathway × preparatório IELTS (reforço do bloco de 16/12):** o parceiro recomendou
+  fortemente o **Pathway**, porque prepara para o **ritmo acadêmico** (leituras prévias,
+  textos longos) e o diploma **vale como prova de proficiência na admissão**; o
+  preparatório de IELTS só prepara para o teste. **IELTS Academic** (admissão na
+  faculdade) **≠ IELTS General** (residência) — são provas diferentes; para residência
+  há outras provas aceitas e um nível mínimo exigido (⚠️ detalhes = parceiro).
+- **Validação de diploma brasileiro:** a **escolha do órgão avaliador** muda como o
+  diploma é classificado (ex.: um curso profissional pode valer mais pontos num avaliador
+  do que em outro) → ⚠️ decisão do parceiro de imigração, nunca da Cibele.
+- **Plano de inglês sob medida para cada cônjuge:** quem vai estudar faz **inglês geral
+  e troca para o Pathway nos últimos meses**, no horário em que os filhos estão na
+  escola; o outro faz **inglês geral + preparatório IELTS** e depois **matrícula separada
+  de francês**. Troca de módulo **a cada ciclo de 4 semanas, sem burocracia e pelo mesmo
+  valor** (conforme relatado — ver Pendências). Matrícula de última hora para começar no
+  **início de janeiro**.
+- **Visto e filhos (⚠️ tudo parceiro/time de vistos):** filhos entram como
+  **dependentes** do visto de estudo dos pais; a **idade de entrada na escola varia por
+  província**; **histórico de viagens anteriores ao Canadá** conta a favor; **biometria**
+  é exigida para quem nunca fez. A estratégia de **entrar como turista e pedir o visto de
+  estudo já no Canadá** foi apresentada pelo parceiro — ⚠️ **diverge** do bloco de 11/12
+  ("troca de status não recomendada em projeto migratório") → ver Pendências; **não
+  usar**. Taxas de aprovação citadas = ⚠️ não repassar.
+- **Próximos passos do caso:** o parceiro envia por e-mail as taxas da assessoria e as
+  opções de curso com os requisitos de inglês; a CI abre as matrículas de inglês.
+
+**O que a Cibele pode falar:** que, em projeto de **imigração**, a CI trabalha com um
+**parceiro especializado** que monta o plano migratório (província, caminhos de
+residência, escolha da instituição) **antes** da matrícula; que a **escolha da
+universidade pode influenciar o caminho de residência**; que o **Pathway prepara para o
+ritmo da faculdade**, não só para a prova; e que **IELTS Academic e IELTS General são
+provas diferentes** (qual fazer = consultor). **Nunca** citar pontuação, nota de corte,
+taxa de aprovação, estratégia de entrada como turista, órgão de validação de diploma ou
+regra de idade escolar dos filhos.
+
 > 🇺🇸 **REGRA CRÍTICA — EUA:** o "Trabalhar e Estudar" nos EUA é um **perfil
 > específico** — ligado a **ensino superior (Community College / faculdade)** com
 > trabalho **On-Campus** (curso de inglês sozinho NÃO dá direito a trabalhar). **A
@@ -3737,8 +3798,24 @@ Estado atual (a refinar com feedback das simulações):
   aniversário de 4 anos do filho caçula como o que "abre" o visto de estudante para ele.
   Confirmar com o time de vistos qual é a regra (visto de estudante × visitante para
   criança pequena acompanhando os pais) antes de qualquer uso.
+  **Atualização 18/12/2026:** na reunião com o parceiro de imigração, os filhos foram
+  tratados como **dependentes do visto de estudo dos pais** (com permissão de estudo
+  própria) e a **idade de entrada na escola variou por província** (uma começa aos 4,
+  outra aos 5). Segue ⚠️ até o time de vistos confirmar.
 - [ ] **Grafia de instituição canadense (reunião de 16/12/2026):** o resumo citou "UFN"
   (campus híbrido perto de Toronto) — confirmar o nome correto antes de incluir em lista.
+  **Atualização 18/12/2026:** o resumo da reunião com o parceiro grafou **"University of
+  Niagara Falls (UNF)"** — provavelmente a mesma instituição; confirmar o nome oficial.
+- [ ] ⚠️ **Canadá — entrar como turista e pedir o visto de estudo lá dentro (reunião de
+  18/12/2026):** o **parceiro de imigração** apresentou essa estratégia (entrar com eTA,
+  estudar parte do curso online, aplicar o visto no Canadá e sair/reentrar para validar
+  na fronteira), enquanto o bloco de **11/12** registra que a troca de status é **mais
+  cara, burocrática e não recomendada em projeto migratório**. O time precisa definir a
+  orientação oficial. Até lá, a Cibele **não comenta** essa estratégia.
+- [ ] **Inglês online — troca de módulo no mesmo contrato e preço do francês (reunião
+  de 18/12/2026):** confirmar com a escola se a troca General → Pathway / preparatório
+  IELTS a cada 4 semanas vale **no mesmo contrato** e se o **curso de francês** tem o
+  **mesmo valor por semana** que o de inglês.
 
 - [ ] ⚠️ **Curso curto nos EUA sem visto de estudante (reunião de 11/12/2026; ver Seção
   10 › curso curto de inglês nos EUA):** confirmar com o time (a) o **limite de horas
@@ -4094,6 +4171,17 @@ tom da ancoragem; modelos de mensagem.
 ---
 
 ## 🗒️ Changelog
+
+- **2026-12-18** — **Granola (2 reuniões, anonimizadas).** (1) Seção 2 › Trabalhar e
+  Estudar › Canadá ganhou o bloco **família com filhos — reunião com a consultoria de
+  imigração parceira** (plano B em paralelo a outro processo migratório, província
+  escolhida pelo plano migratório, caminhos de residência — francês, alta remuneração,
+  programa provincial ligado à lista de instituições —, escolha da universidade pela lista
+  provincial, Pathway × IELTS e Academic × General, validação de diploma, plano de inglês
+  por cônjuge, filhos como dependentes) — tudo ⚠️ consultor/parceiro. (2) Reunião de
+  turismo (Itália) só registrada. 2 pendências novas (entrada como turista × troca de
+  status não recomendada; troca de módulo e preço do francês) e 2 atualizadas (idade dos
+  filhos; grafia da instituição). Sem alteração no prompt.
 
 - **2026-12-17** — **Granola (2 reuniões, anonimizadas).** (1) Seção 2 ganhou **Graduação
   nos EUA após o Ensino Médio** (logo antes de High School na Nova Zelândia): condução
