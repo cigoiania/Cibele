@@ -1634,6 +1634,30 @@ negociação — não ofertar à Cibele como produto fechado._
 - **Estratégia (time):** plano A grupo próprio diferenciado; plano B acoplar
   ao grupo oficial da CI; possível "test drive" antes de grupo de loja.
 
+### Intercâmbio Teen — Silicon Valley Boot Camp (empreendedorismo, julho/2027) · ⚠️ consultor
+
+_Fonte: reunião de alinhamento com o parceiro do programa (Granola, 21/12/2026),
+anonimizada. **Divulgação ainda em montagem** — até o time confirmar, a Cibele não oferta
+por conta própria: registra o interesse e encaminha._
+
+- **O que é:** programa de **~2 semanas em julho (12 a 27/07/2027)** no **Vale do Silício**,
+  com aulas de **empreendedorismo** com professores ligados a Stanford e visitas a
+  empresas e instituições de tecnologia (citadas: Computer History Museum, Stanford,
+  Google, NASA, Tesla, Plug and Play). ⚠️ Roteiro sujeito a confirmação.
+- **Público:** **13 a 17 anos**, com inglês **B2 no mínimo** — **não é curso de idioma**.
+- **Turma internacional:** jovens de vários países (ex.: Coreia do Sul, China, Singapura,
+  Portugal, México, EUA).
+- **Programa paralelo para os pais:** começa cerca de uma semana depois (dia 19), voltado
+  a **empresários e executivos**, com programação separada, mas os pais podem assistir à
+  **apresentação final** dos filhos e a **formatura é conjunta**.
+- **Perfil que combina:** adolescente com inglês já avançado, interessado em tecnologia,
+  negócios ou inovação — e pai/mãe empresário que gostaria de ir junto. Vale perguntar o
+  **nível de inglês** cedo: abaixo de B2, o caminho é um Teen com foco em idioma.
+- **Turma fechada para colégio:** já existiu versão de **1 semana** exclusiva para uma
+  escola (referência para o consultor em conversas com colégios).
+- ⚠️ **Só consultor:** valor (~US$ 8 mil em quarto duplo/triplo, referência interna), o que
+  está incluso, condição promocional, passagem/bloqueio aéreo e visto.
+
 ### High School — países oficiais e estrutura do programa
 
 _Fonte: material oficial de referência da CI (PDF "Pronta referência High School",
@@ -1945,6 +1969,40 @@ confirmar com o consultor._
     carnaval)** e **matrícula em fevereiro/março** do ano de embarque; a **feira da
     CI em março** pode ter condições especiais (⚠️ a Cibele não promete condição —
     ver pendência da feira de março/2027).
+- **Reunião de atendimento de 21/12/2026 (Granola, anonimizada — responsável por
+  aluna que vai cursar o 2º ano do EM em 2027, embarque só em agosto/setembro de 2028,
+  no início do 3º ano; o outro responsável mora fora e ainda precisa ser consultado):**
+  modelo de como conduzir um lead de **J-1 com prazo longo**. Não repete o que já está
+  nos blocos acima (operadora, "nada é garantido", quitação em maio, histórico de 3 anos).
+  - **Prazo longo vira plano, não espera:** o consultor listou o que já dá para fazer
+    agora — **levantar o histórico escolar dos últimos 3 anos**, **manter boas notas no
+    ano que antecede o embarque** (queda de nota tira a elegibilidade), **conversar com o
+    outro responsável** e marcar uma **meta de entrada** (feira de março). Cada reunião
+    termina com um próximo passo por pessoa.
+  - **Decisor ausente:** quando só um dos pais está na reunião, perguntar cedo se há
+    outro responsável que participa da decisão e deixar combinado como ele será
+    informado.
+  - **Preocupação com Enem/vestibular no 3º ano:** o consultor apresentou como
+    alternativa o **semestre com início em janeiro** (~4 a 4,5 meses, sem graduação), que
+    preserva o Enem. A recomendação segue sendo o **ano completo**, porque o semestre
+    custa quase o mesmo (⚠️ vagas de janeiro são mais limitadas — consultor).
+  - **"Dá para se formar lá?":** o consultor registra no application o **desejo de
+    graduar**; muitas escolas deixam **participar da cerimônia**. Isso **não é promessa de
+    diploma** — a regra continua: quem decide é a escola, **nunca prometer diploma**.
+  - **Orientação em Nova York (3 dias, com outros intercambistas):** argumento prático
+    além da integração — **facilita a compra da passagem**, porque a família compra só o
+    trecho até Nova York (⚠️ valores = consultor; ver Pendências).
+  - **Saúde:** condição leve de pele foi mencionada e, segundo o consultor, não
+    impede. Mesmo assim, **toda condição é declarada no application** (nada pode ser
+    omitido) e quem avalia é o consultor.
+  - **Referência interna para 2028 (⚠️ consultor):** ~R$ 58–59 mil sem indicação e
+    ~R$ 63 mil com indicação de região, coerente com os ~R$ 60 mil já registrados. Se é
+    possível **garantir hoje o preço de um embarque de 2028** ainda será verificado — a
+    Cibele **não promete** travar preço.
+  - **O que a Cibele pode falar:** que começar com mais de um ano de antecedência é uma
+    vantagem; que notas, inglês e saúde são os três pontos de elegibilidade; que dá para
+    conversar sobre ano completo ou semestre conforme o plano de vestibular; e que é
+    ótimo que **os dois responsáveis** participem da conversa com o consultor.
 - ⚠️ **A ESCLARECER:** a reunião de 09/09/2026 cita as operadoras J-1 como
   **"SMG"** (preferida, mais suporte) e **"Setuza"** — nomes que não batem
   com as operadoras já registradas (**Izy** e **Cetusa**, reunião 06/08/2026).
@@ -2108,6 +2166,52 @@ EUA** com mentoria; que existem os caminhos **universidade direta** e **Communit
 com transferência (2+2)**; que o processo leva **cerca de um ano** antes do início das
 aulas; que **bolsas por mérito** podem ser solicitadas na candidatura (sem prometer); e
 que o próximo passo é uma **reunião com o consultor, com os pais**.
+
+### High School na Alemanha e caminho para a universidade alemã (⚠️ consultor)
+
+_Fonte: reunião de atendimento (Granola, 21/12/2026), anonimizada — adolescente de 14
+anos, do interior, entrando no 9º ano, alemão perto do B1, sem passaporte, que sonha
+fazer High School e faculdade na Alemanha (área da saúde). Complementa a seção Europa de
+`produto-high-school.md` e as tabelas de High School da Alemanha em
+`produto-cursos-idiomas-escolas.md`; onde diverge delas, ver Pendências._
+
+**Modo de conduzir (o que funcionou na reunião):**
+- **Acolher o sonho grande e transformá-lo em etapas:** em vez de vender o programa mais
+  longo, o consultor mostrou **três caminhos** e recomendou o de melhor custo-benefício:
+  1. **Ensino médio completo na Alemanha** (3 anos): imersão total, investimento maior,
+     visto renovado periodicamente.
+  2. **Só o último ano do ensino médio + aplicação para universidade** — **recomendação
+     do consultor**: o aluno sai no meio do 3º ano, faz o ano letivo lá, com **mentoria
+     para aplicar em universidades públicas**, e emenda na faculdade.
+  3. **Programa de férias** (acampamento de verão ou curso de curta duração): primeira
+     experiência, sem o processo de visto de longa duração.
+- **Usar o tempo a favor:** com 2–3 anos de antecedência, sair da reunião com três
+  tarefas simples: **evoluir no alemão**, **tirar o passaporte** e a família **começar a
+  poupar aos poucos**.
+- **Ser transparente sobre medicina:** segundo o consultor, o caminho apresentado foi
+  entrar por uma **área biológica** e depois aplicar para medicina, num processo **mais
+  longo que no Brasil**. ⚠️ Regra de acesso a confirmar — a Cibele não explica nem promete.
+- **Falar cedo da comprovação financeira:** é dinheiro que fica **guardado**, diferente do
+  custo do programa; pode vir de **parentes próximos** (⚠️ confirmar). Sem ela, o visto não
+  sai mesmo com o aceite da escola.
+
+**Requisitos citados:** **boas notas** e **alemão B1** no mínimo (**B2** para acompanhar
+aulas 100% em alemão); **inglês B1** ajuda como apoio. No programa sem escolha de cidade, a
+colocação costuma ser **fora de Berlim**; escolher a cidade custa mais.
+
+**Suporte citado:** aplicação, orientação de visto, família anfitriã, documentos de saúde e
+vacinas, orientação de voo e **psicóloga intercultural** para preparar a família.
+
+**⚠️ Só consultor (não afirmar):** todos os valores (na reunião, ~R$ 87–88 mil o ano, ~R$ 100
+mil com passagem e extras), valor e forma da comprovação financeira, regras de visto, voo de
+menor desacompanhado, acesso a medicina, custo da mentoria e chance de aceite.
+
+**O que a Cibele pode falar:** que a CI atende **High School na Alemanha**; que nas escolas
+públicas as aulas são **na língua local**, por isso **o alemão é essencial**; que existem
+caminhos diferentes (ensino médio completo, só um período ou programa de férias); que
+**começar a planejar cedo ajuda muito**; e que o próximo passo é uma **conversa do consultor
+com os pais**. Com o próprio adolescente, **não cravar valores** (ver "Ancoragem de
+investimento quando o interlocutor é o próprio menor").
 
 ### High School na Nova Zelândia
 
@@ -3629,6 +3733,36 @@ está no bloco de Londres acima._
   caixas sem tarifa** na Europa. ⚠️ Tarifas mudam — a Cibele só menciona que o consultor
   orienta sobre dinheiro em espécie.
 
+**Reunião de pré-embarque — curso de idioma em Auckland (casa de família, chegada no
+início de janeiro):**
+
+_Fonte: reunião de pré-embarque (Granola, 21/12/2026), anonimizada. Complementa o checklist
+da Nova Zelândia de 30/11 (acima). A Cibele não conduz pós-venda — acolhe e encaminha._
+
+- **Abrir o portal da escola junto com o aluno:** o e-mail com o login já tinha chegado e
+  estava perdido na caixa de entrada — procurar **durante a chamada**. No portal ficam o
+  **teste pré-chegada** e o **questionário da primeira semana**.
+- **O teste pré-chegada já vale como teste oficial de nível:** orientar a fazer **com calma**,
+  num momento tranquilo.
+- **Conferir a grafia do nome no NZeTA letra por letra:** saiu com **uma letra errada no
+  sobrenome** e precisou ser **reemitido**; o **código antigo foi cancelado** e vale só o
+  novo. Passaporte renovado → número atualizado no cadastro.
+- **Usar a versão final da carta de aceitação:** quando há mais de uma, vale a que confirma
+  o **pagamento integral**; descartar as anteriores para não levar a errada.
+- **Chegada real × início da acomodação:** a reserva pode começar um dia antes da chegada do
+  voo — conferir se o **transfer** está marcado para o **dia real de chegada**.
+- **Contato com a família anfitriã é feito pelo próprio aluno**, não pelos pais: mensagem se
+  apresentando, com o dia de chegada e perguntas simples (ponto de ônibus, outros
+  intercambistas na casa).
+- **Transporte em Auckland:** mostrar no mapa a rota casa → escola (no caso, ~40 min de
+  ônibus até o centro). O **cartão de transporte AT HOP** pode ser comprado online e
+  entregue no endereço da família anfitriã antes da chegada (⚠️ combinar com ela).
+- **Chip:** verificar se o aparelho aceita **eSIM**; a CI consegue ativar na hora, até no
+  aeroporto.
+- **Kit de embarque:** pode ser **enviado para outra cidade** quando o aluno não está em
+  Goiânia — combinar a data em que haverá alguém para receber.
+- **Passagem comprada por fora:** pedir o **PDF completo de ida e volta**.
+
 ## 11. Ferramentas / Sistemas Internos
 
 ### Leitura da ficha do lead no CRM
@@ -3788,6 +3922,32 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **High School Alemanha — divergências da reunião de 21/12/2026 (ver Seção 2 ›
+  High School na Alemanha):** (a) **comprovação financeira e visto:** a reunião citou
+  R$ 90–110 mil guardados, inclusive em nome de parentes, exigidos pelo consulado; a base
+  (documento GLS, para curso de idioma) fala em **conta bloqueada de ≈ EUR 12 mil** e
+  pedido de residência feito **já na Alemanha** — confirmar a regra para High School.
+  (b) **Berlim ~3x mais caro:** o resumo traz um valor ilegível ("R$ 12.000 euros"), e as
+  tabelas da base mostram diferença bem menor entre "sem escolha" e "com escolha de
+  cidade". (c) **Embarque em agosto** × janeiro/setembro na brochura Europa. (d)
+  **Programas de férias:** a reunião citou acampamento a partir de 14 anos e programa em
+  Berlim a partir de 16; a base tem GLS Junior a partir de 12. (e) **Acesso a medicina** por
+  área biológica e **mentoria para universidades públicas** (~R$ 20 mil): confirmar a regra
+  e se é produto padrão. (f) **Voo de menor:** idade a partir da qual o acompanhamento da
+  companhia é dispensado (citado 16) varia por companhia.
+- [ ] ⚠️ **High School EUA J-1 — reunião de 21/12/2026:** (a) taxas de **indicação de região /
+  estado / estado concorrido** apareceram em **reais** (R$ 600 / 800 / 1.000–1.500); em
+  12/11 eram os mesmos números em **dólar** — provável erro de moeda no resumo, confirmar.
+  (b) **Orientação em Nova York: ~R$ 6–7 mil** — responde em parte à pendência de 12/11;
+  confirmar valor e o que inclui. (c) **Gastos pessoais** citados em ~US$ 200/mês (e
+  R$ 1.500–2.000, que não batem entre si) × **USD 300/mês** no descritivo. (d) É possível
+  **garantir o preço de 2028** agora? (e) Estados concorridos voltaram a aparecer como
+  **indicáveis com taxa maior** (reforça a pendência de 12/11).
+- [ ] ⚠️ **Silicon Valley Boot Camp (reunião de 21/12/2026):** confirmar se a Cibele **já pode
+  ofertar**; o que o valor inclui (passagem, refeições, seguro, visitas); o prazo da
+  condição promocional (31/01 ou março — os dois foram citados); se o **bloqueio aéreo de
+  julho** existe; e qual o **canal de destino** do QR code da divulgação (se for o WhatsApp
+  da Cibele, ela precisa estar preparada para receber esses leads).
 - [ ] ⚠️ **Canadá — quem opera a aplicação para universidades (reunião de 16/12/2026; ver
   Seção 2 › Trabalhar e Estudar › Canadá):** o consultor relatou que a aplicação passou a
   um **novo núcleo** (universidades parceiras + mentoria), com portfólio incompleto,
@@ -3883,6 +4043,8 @@ Estado atual (a refinar com feedback das simulações):
   quais destinos e com quais condições antes de a Cibele mencionar. (c) Confirmar data
   e local da **próxima feira da CI (~12/03/2027, São Paulo)** e se haverá condição
   especial de câmbio.
+  **Atualização 21/12/2026:** outra reunião citou **10 a 12/03/2027**, com possível câmbio
+  melhor ou boleto pelo valor à vista — segue sem confirmação; a Cibele não promete.
 - [ ] ⚠️ **Nova Zelândia — declaração de dinheiro na chegada (reunião de 30/11/2026;
   ver Seção 10 › Reunião de pré-embarque NZ):** o resumo dizia "máximo NZD 10.000";
   confirmar se é **limite para declarar** (acima disso declara) ou teto, antes de
@@ -4171,6 +4333,15 @@ tom da ancoragem; modelos de mensagem.
 ---
 
 ## 🗒️ Changelog
+
+- **2026-12-21** — **Granola (4 reuniões, anonimizadas).** (1) Seção 2 ganhou **High School
+  na Alemanha e caminho para a universidade** (três caminhos, requisitos de alemão,
+  planejamento antecipado). (2) **High School EUA J-1:** bloco de lead com **prazo longo**
+  (embarque 2028), decisor ausente, semestre × Enem, desejo de graduar sem promessa de
+  diploma. (3) **Intercâmbio Teen — Silicon Valley Boot Camp** (julho/2027), ainda em
+  montagem, não ofertar sem confirmação. (4) Seção 10: **pré-embarque em Auckland** (teste
+  pré-chegada oficial, grafia do NZeTA, AT HOP, transfer no dia real). 3 pendências novas e
+  1 atualizada (feira de março). Sem alteração no prompt.
 
 - **2026-12-18** — **Granola (2 reuniões, anonimizadas).** (1) Seção 2 › Trabalhar e
   Estudar › Canadá ganhou o bloco **família com filhos — reunião com a consultoria de
