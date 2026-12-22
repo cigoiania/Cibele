@@ -989,6 +989,51 @@ setembro, adulta (caso real anonimizado — Granola, 17/12/2026):**
   Consultor:** escola, acomodação, refeições, transporte, valores, promoções,
   câmbio e regra de cancelamento.
 
+**Malta — inglês para negócios, adulto profissional, 3 meses a partir de
+fevereiro: conversa com a representante da escola (Berlitz, St. Julian's) (caso
+real anonimizado — Granola, 22/12/2026):**
+- **Perfil e objetivo:** profissional já formado, inglês **B1/B2**, que pausou
+  a especialização no Brasil para construir **trajetória internacional**
+  (congressos, parcerias, empreendedorismo). Quer **inglês corporativo**, não só
+  conversação. Malta entrou como base de custo mais baixo para depois circular
+  pela Europa.
+- **Modo de conduzir (a Cibele pode usar a lógica):**
+  - **Perguntar para que o inglês vai servir** antes de falar de escola: carreira
+    internacional → **Business English**; destravar a fala → conversação.
+  - **Teste de nível antes de prometer o Business:** a escola avalia se o aluno
+    entra direto ou se precisa de algumas semanas de **General English** antes.
+  - **Comparar duas cargas horárias** em vez de uma proposta única: (1) Business
+    **20 aulas/semana (~3 h/dia) + conversação à tarde** (eletiva, mistura níveis,
+    foco em confiança e falar em público); (2) Business **30 aulas/semana (~4h30/dia)**.
+    **Aula individual** existe, mas é cara — não foi recomendada como base do plano.
+  - **Acomodação pelo jeito de viver:** perguntar se a pessoa prefere silêncio ou
+    movimento, e privacidade ou convivência.
+- **Escola (informado pela própria representante — ⚠️ consultor):** quase 40 anos,
+  **parceira da Berlitz desde 2022** (independente, não é franquia); prédio
+  renovado em 2024, a ~3 min do mar; **máximo de 12 alunos por sala** (8 a 10 fora
+  da alta temporada); média de idade de **27 anos** em 2026.
+  - **Aula:** tema e vocabulário com gramática em contexto → exercícios →
+    **performance final** (apresentação, role play ou redação). No Business, os
+    temas são adaptados à **área do aluno**.
+  - **Material 100% digital**, com acesso por 12 meses. **10 níveis** em General e
+    em Business; ao completar 85% dos exercícios, abre o teste do próximo nível.
+- **Acomodação (⚠️ consultor):**
+  - **Apartamento estudantil compartilhado** a ~15 min a pé (até 6 alunos, 3
+    quartos, 2 banheiros), com opção de quarto e banheiro individuais.
+  - **Campus Hub Plus:** estúdio individual com mini cozinha, mais silencioso, fora
+    da área turística (~10 min de ônibus ou táxi; ⚠️ ver Pendências).
+  - **Casa de família não foi recomendada** para 12 semanas em Malta, pelo transporte.
+- **Região de St. Julian's:** turística e descrita como segura, com supermercado a
+  menos de 10 min a pé, praia (Balluta Bay) a ~5 min e vida noturna (Paceville) a
+  ~15 min. Ônibus cobre a ilha e os aplicativos de transporte funcionam bem.
+- **Data:** início ideal em **fevereiro**, no máximo **meados de março** (⚠️ ver
+  Pendências sobre a temporada).
+- **O que a Cibele pode falar:** que em Malta há **Business English** além do inglês
+  geral; que o **teste de nível** define por onde começar; que dá para combinar aulas
+  com conversação ou escolher carga mais intensiva; que há acomodação compartilhada
+  ou individual. **⚠️ Consultor:** escola, acomodação, vagas, valores, e regras de
+  permanência — sobretudo se o aluno quiser **estender além dos 3 meses**.
+
 **Adolescente de 16 anos, 5–6 meses no 1º semestre, inglês já avançado —
 Malta × High School Canadá × curso de inglês + francês em Montreal (caso real
 anonimizado — Granola, 03/12/2026):**
@@ -2166,6 +2211,52 @@ EUA** com mentoria; que existem os caminhos **universidade direta** e **Communit
 com transferência (2+2)**; que o processo leva **cerca de um ano** antes do início das
 aulas; que **bolsas por mérito** podem ser solicitadas na candidatura (sem prometer); e
 que o próximo passo é uma **reunião com o consultor, com os pais**.
+
+### Intercâmbio de idioma + faculdade no exterior — jovem de 18 anos voltando de High School (⚠️ consultor)
+
+_Fonte: reunião com a família (Granola, 21/12/2026), anonimizada — jovem que completa 18
+anos, volta do Canadá em janeiro, tem **passaporte europeu** e ainda não concluiu
+formalmente o Ensino Médio. Complementa as seções de graduação no Canadá e nos EUA (acima)._
+
+**Modo de conduzir (o que funcionou na reunião):**
+- **A dúvida real dos pais era maturidade, não preço:** se o jovem vai **valorizar o
+  investimento**. O consultor não pressionou: a família vai **reencontrá-lo primeiro**, ver
+  as notas do semestre e **retomar em fevereiro, depois do Carnaval**, com reunião combinada.
+- **Dividir a decisão em etapas:** primeiro o intercâmbio de idioma, depois a faculdade,
+  com a preparação das candidaturas podendo correr **em paralelo**.
+- **Descartar destinos explicando o motivo:** Suécia (no dia a dia se fala sueco, não
+  inglês) e Austrália (custo do visto só compensa em estadia longa).
+
+**Rota sugerida:**
+1. **~4 meses no interior da Inglaterra** (ex.: Eastbourne), a partir de março/abril: cidade
+   menor e **menos brasileiros fora da temporada** → mais imersão.
+2. **1 a 2 meses em Malta no verão (julho)**, com curso de **~3 h/dia** para sobrar tempo
+   para **trabalhar** — possível no caso por causa do **passaporte europeu**. ⚠️ Isso
+   **não vale para a Inglaterra** (fora da União Europeia) nem para quem não tem esse
+   passaporte; regras sempre com o consultor.
+3. **IELTS em julho/agosto**, no fim do intercâmbio, com o inglês no ponto mais alto; com a
+   nota, dá para mirar o início da faculdade em janeiro seguinte.
+
+**IELTS como termômetro (referência — cada universidade define a sua regra):** Academic
+**6,5 a 7** costuma habilitar para a universidade; **5,5 a 6** pode render **carta
+condicional**; validade de **2 anos**. O **Duolingo não é aceito em todas** as instituições.
+
+**Dois caminhos de candidatura em paralelo (⚠️ consultor):**
+- **EUA, aplicação direta em universidades parceiras:** primeiro ano adaptado
+  (**Foundation / International Year 1**), que aceita inglês mais baixo e evolui ao longo
+  do ano. O **community college** segue como opção mais econômica.
+- **Europa, com mentoria especializada:** plano personalizado (perfil, bolsas, passaporte
+  europeu), **até 10 universidades em até 5 países**, duração de **até 2 anos** e cerca de
+  1 mês de preparação da equipe antes de começar.
+
+**⚠️ Só consultor (não afirmar):** valores e condições da mentoria e da aplicação, bolsas,
+chance de aceite, regra de trabalho em Malta, visto, e se é possível aplicar com o **Ensino
+Médio ainda pendente** (ver Pendências).
+
+**O que a Cibele pode falar:** que dá para **combinar um intercâmbio de idioma com o plano
+de faculdade**; que cidades menores fora da temporada favorecem a imersão; que o **IELTS**
+costuma ser pedido e vale 2 anos; e que não há problema em a família **decidir com calma** —
+perguntar quando prefere retomar e encaminhar ao consultor.
 
 ### High School na Alemanha e caminho para a universidade alemã (⚠️ consultor)
 
@@ -3922,6 +4013,23 @@ Estado atual (a refinar com feedback das simulações):
 
 ## ❓ Pendências e Dúvidas
 
+- [ ] ⚠️ **Malta/Berlitz — reunião de 22/12/2026 (ver Seção 2 › Cursos de Idioma › Malta):**
+  (a) **Alta temporada:** a mesma reunião citou julho a setembro e também abril/maio (como
+  motivo para começar até meados de março) — confirmar o calendário no tarifário; a base
+  registra **setembro como preço de baixa** em outra escola (IELS). (b) **Campus Hub Plus:** é
+  o mesmo complexo do **Campus Hub** já registrado? Tempo até a escola: ~10 min aqui × ~25 a
+  40 min nas reuniões anteriores (outras escolas). (c) **Recomendação da escola:** em
+  novembro/dezembro a Berlitz não foi recomendada (acomodação em obra/não lançada); agora
+  entrou como opção principal para Business English — confirmar se a ressalva caiu.
+- [ ] ⚠️ **Faculdade no exterior — reunião de 21/12/2026 (ver Seção 2 › Intercâmbio de idioma +
+  faculdade no exterior):** (a) **Ensino Médio pendente:** foi dito que dá para aplicar "sem
+  problema" com a conclusão pendente e que a prova nacional (Encceja) é só em agosto —
+  confirmar com o parceiro e definir como orientar. (b) **Mentoria:** na Europa, até 10
+  universidades em 5 países; em 17/12, para os EUA, mínimo de 5 universidades — são produtos
+  diferentes? Confirmar escopo, prazo (citado de agosto/2027 a agosto/2028) e preço vigente
+  (~R$ 24,9 mil, referência interna; ~R$ 20 mil citados em 21/12 para universidades alemãs).
+  (c) **Bolsas de até US$ 40 mil** em 4 anos: confirmar a origem do número; a Cibele não cita.
+  (d) **Austrália:** visto de ~R$ 12 mil e mínimo de 8 meses para compensar — confirmar.
 - [ ] ⚠️ **High School Alemanha — divergências da reunião de 21/12/2026 (ver Seção 2 ›
   High School na Alemanha):** (a) **comprovação financeira e visto:** a reunião citou
   R$ 90–110 mil guardados, inclusive em nome de parentes, exigidos pelo consulado; a base
@@ -4333,6 +4441,13 @@ tom da ancoragem; modelos de mensagem.
 ---
 
 ## 🗒️ Changelog
+
+- **2026-12-22** — **Granola (3 reuniões, anonimizadas; 1 de turismo, só registro).**
+  (1) Seção 2 › Cursos de Idioma › Malta ganhou o caso de **Business English para adulto
+  profissional** (Berlitz: duas cargas horárias, teste de nível, estrutura da aula,
+  acomodações). (2) Seção 2 ganhou **Intercâmbio de idioma + faculdade no exterior** (jovem
+  de 18 anos: Inglaterra + Malta, IELTS, aplicação nos EUA × mentoria na Europa, objeção de
+  maturidade). 2 pendências novas. Sem alteração no prompt.
 
 - **2026-12-21** — **Granola (4 reuniões, anonimizadas).** (1) Seção 2 ganhou **High School
   na Alemanha e caminho para a universidade** (três caminhos, requisitos de alemão,
